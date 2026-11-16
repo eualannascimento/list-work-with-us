@@ -1,5 +1,5 @@
 Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
-1,2026-06-05,1Doc,Saúde,Site da Empresa,https://1doc.com.br/carreiras
+0,2026-06-05,1Doc,Saúde,Site da Empresa,https://1doc.com.br/carreiras
 1,2026-02-22,2comconsulting,Serviços e Outros,Gupy,https://2comconsulting.gupy.io
 1,2026-02-22,3coracoes,Serviços e Outros,Gupy,https://3coracoes.gupy.io
 1,2026-02-22,3corptechnology,Tecnologia,Gupy,https://3corptechnology.gupy.io
@@ -914,7 +914,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-08-23,Miebach Consulting,Serviços e Outros,Recruitee,https://miebachconsulting.recruitee.com
 1,2026-02-19,Mills,Serviços e Outros,Gupy,https://mills.gupy.io
 1,2026-08-23,Minalba Brasil,Agro e Alimentos,Site da Empresa,https://minalbabrasil.com.br/trabalhe-conosco
-1,2025-01-23,Mindbody,Tecnologia,Greenhouse,https://boards.greenhouse.io/mindbody
+0,2025-01-23,Mindbody,Tecnologia,Greenhouse,https://boards.greenhouse.io/mindbody
 1,2026-02-20,Mineirao Atacarejo,Serviços e Outros,Gupy,https://mineirao.gupy.io
 1,2026-02-19,Minerva Foods,Serviços e Outros,Gupy,https://minervafoods.gupy.io
 1,2026-07-18,Minsait (Indra),Tecnologia,SuccessFactors,https://careers.minsait.com/search/?q=
@@ -1013,7 +1013,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-08-23,Omint,Saúde,Gupy,https://omint.gupy.io
 1,2026-05-20,Omni,Financeiro,Gupy,https://vemseromni.gupy.io
 1,2025-03-18,ONR – Registro de Imóveis Eletrônico,Serviços e Outros,Quickin,https://jobs.quickin.io/registradores/jobs
-0,2026-07-18,Open English,Educação,Site da Empresa,https://www.openenglish.com/careers
+1,2026-07-18,Open English,Educação,Site da Empresa,https://www.openenglish.com/careers
 1,2026-08-23,OpenText,Tecnologia,GenericSitemap,https://careers.opentext.com
 1,2026-05-21,Opportunity,Financeiro,Gupy,https://opportunity.gupy.io
 1,2026-02-19,Oracle,Tecnologia,Site da Empresa,https://www.oracle.com/careers
@@ -1305,7 +1305,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-02-19,Tokio Marine,Financeiro,Gupy,https://tokiomarine.gupy.io
 1,2026-08-23,Tora,Logística e Mobilidade,PandaPe,https://grupotora.pandape.infojobs.com.br
 0,2026-07-18,Toro Investimentos,Financeiro,Gupy,https://toro.gupy.io
-1,2026-02-19,Total Express,Serviços e Outros,Gupy,https://totalexpress.gupy.io
+0,2026-02-19,Total Express,Serviços e Outros,Gupy,https://totalexpress.gupy.io
 1,2026-06-05,TotalEnergies,Serviços e Outros,Site da Empresa,https://jobs.totalenergies.com
 1,2025-12-26,Toyota Brasil,Indústria,Workday,https://toyota.wd503.myworkdayjobs.com/pt-BR/TLAC
 0,2026-07-18,Trace Finance,Financeiro,Gupy,https://tracefinance.gupy.io
