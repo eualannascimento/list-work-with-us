@@ -304,7 +304,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-05-21,ClickSign,Tecnologia,Gupy,https://clicksign.gupy.io
 1,2026-02-19,Cloudera,Tecnologia,Workday,https://cloudera.wd5.myworkdayjobs.com/External_Career
 1,2026-07-18,Cloudflare,Tecnologia,Greenhouse,https://boards.greenhouse.io/cloudflare
-0,2026-02-19,CloudWalk,Financeiro,Lever,https://jobs.lever.co/cloudwalk
+1,2026-02-19,CloudWalk,Financeiro,Lever,https://jobs.lever.co/cloudwalk
 1,2026-02-20,Club Athletico Paranaense,Serviços e Outros,Gupy,https://athletico.gupy.io
 1,2026-07-18,CNH Industrial,Indústria,Site da Empresa,https://careers.cnhindustrial.com
 1,2026-05-21,CNN Brasil,Serviços e Outros,Gupy,https://cnnbrasil.gupy.io
@@ -422,7 +422,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-07-18,Digital Innovation One,Educação,Site da Empresa,https://www.dio.me
 0,2026-02-19,Direcional,Serviços e Outros,Gupy,https://direcionalengenharia.gupy.io
 1,2026-07-18,Disney,Mídia e Entretenimento,Site da Empresa,https://jobs.disneycareers.com
-1,2025-03-18,dLocal,Financeiro,Lever,https://jobs.lever.co/dlocal
+0,2025-03-18,dLocal,Financeiro,Lever,https://jobs.lever.co/dlocal
 1,2026-08-23,DNV,Serviços e Outros,Plataforma Interna,https://www.dnv.com.br/careers
 1,2026-02-19,Dock,Serviços e Outros,Gupy,https://dock.gupy.io
 1,2026-02-19,Docket,Tecnologia,Gupy,https://docket.gupy.io
@@ -1013,7 +1013,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-08-23,Omint,Saúde,Gupy,https://omint.gupy.io
 1,2026-05-20,Omni,Financeiro,Gupy,https://vemseromni.gupy.io
 1,2025-03-18,ONR – Registro de Imóveis Eletrônico,Serviços e Outros,Quickin,https://jobs.quickin.io/registradores/jobs
-1,2026-07-18,Open English,Educação,Site da Empresa,https://www.openenglish.com/careers
+0,2026-07-18,Open English,Educação,Site da Empresa,https://www.openenglish.com/careers
 1,2026-08-23,OpenText,Tecnologia,GenericSitemap,https://careers.opentext.com
 1,2026-05-21,Opportunity,Financeiro,Gupy,https://opportunity.gupy.io
 1,2026-02-19,Oracle,Tecnologia,Site da Empresa,https://www.oracle.com/careers
@@ -1194,7 +1194,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 0,2026-07-18,Servier,Saúde,Gupy,https://servier.gupy.io
 1,2026-08-23,SGS,Serviços e Outros,SmartRecruiters,https://careers.smartrecruiters.com/sgs
 1,2025-03-18,Shape Digital,Tecnologia,InHire,https://shapedigital.inhire.app/vagas
-1,2026-07-18,Shein,Varejo e Consumo,Greenhouse,https://boards.greenhouse.io/shein
+0,2026-07-18,Shein,Varejo e Consumo,Greenhouse,https://boards.greenhouse.io/shein
 1,2025-01-20,Shopee,Serviços e Outros,PandaPe,https://shopee.pandape.infojobs.com.br
 1,2026-06-05,Shopify,Tecnologia,Site da Empresa,https://www.shopify.com/careers
 1,2026-02-20,Shoulder,Serviços e Outros,Gupy,https://shoulder.gupy.io
