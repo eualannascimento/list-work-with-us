@@ -304,7 +304,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-05-21,ClickSign,Tecnologia,Gupy,https://clicksign.gupy.io
 1,2026-02-19,Cloudera,Tecnologia,Workday,https://cloudera.wd5.myworkdayjobs.com/External_Career
 1,2026-07-18,Cloudflare,Tecnologia,Greenhouse,https://boards.greenhouse.io/cloudflare
-1,2026-02-19,CloudWalk,Financeiro,Lever,https://jobs.lever.co/cloudwalk
+0,2026-02-19,CloudWalk,Financeiro,Lever,https://jobs.lever.co/cloudwalk
 1,2026-02-20,Club Athletico Paranaense,Serviços e Outros,Gupy,https://athletico.gupy.io
 1,2026-07-18,CNH Industrial,Indústria,Site da Empresa,https://careers.cnhindustrial.com
 1,2026-05-21,CNN Brasil,Serviços e Outros,Gupy,https://cnnbrasil.gupy.io
@@ -729,7 +729,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 0,2026-07-18,Insper,Educação,Gupy,https://insper.gupy.io
 0,2026-07-18,Instituto Atlântico,Tecnologia,Gupy,https://institutoatlantico.gupy.io
 0,2026-07-18,Instituto Eldorado,Tecnologia,Gupy,https://eldorado.gupy.io
-1,2026-08-23,Instituto Mauá de Tecnologia,Educação,PandaPé,https://institutomauadetecnologia.pandape.infojobs.com.br
+0,2026-08-23,Instituto Mauá de Tecnologia,Educação,PandaPé,https://institutomauadetecnologia.pandape.infojobs.com.br
 0,2026-07-18,Integration Consulting,Serviços e Outros,Gupy,https://integration.gupy.io
 1,2022-03-27,Intel,Tecnologia,Manual,https://jobs.intel.com
 1,2026-06-05,Intelbras,Indústria,Site da Empresa,https://www.intelbras.com/pt-br/carreiras
@@ -1036,7 +1036,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-08-23,Panco,Agro e Alimentos,PandaPé,https://panco.pandape.infojobs.com.br
 1,2026-02-19,Panvel (Dimed),Serviços e Outros,Gupy,https://panvel.gupy.io
 1,2026-02-19,Paramount,Serviços e Outros,SuccessFactors,https://careers.paramount.com
-1,2025-01-23,Paraná Banco,Financeiro,Quickin,https://jobs.quickin.io/paranabanco/jobs
+0,2025-01-23,Paraná Banco,Financeiro,Quickin,https://jobs.quickin.io/paranabanco/jobs
 1,2023-02-26,Paschoalotto,Serviços e Outros,Gupy,https://paschoalotto.gupy.io
 1,2026-08-23,Passarelli,Construção e Imóveis,Gupy,https://carreiraspassarelli.gupy.io
 1,2026-08-23,Patrimar,Construção e Imóveis,Site da Empresa,https://www.patrimar.com.br/fale-conosco/trabalhe-conosco
@@ -1203,7 +1203,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 0,2026-07-18,Sidia,Tecnologia,Gupy,https://sidia.gupy.io
 1,2026-06-06,Siemens Brasil,Indústria,Site da Empresa,https://jobs.siemens.com
 0,2026-07-18,Siemens Gamesa,Energia e Utilities,Site da Empresa,https://www.siemensgamesa.com/careers
-0,2026-07-18,Sigma Lithium,Indústria,Site da Empresa,https://www.sigmalithiumresources.com/careers
+1,2026-07-18,Sigma Lithium,Indústria,Site da Empresa,https://www.sigmalithiumresources.com/careers
 1,2026-07-18,Sigmoid,Tecnologia,Greenhouse,https://boards.greenhouse.io/sigmoid
 1,2026-08-23,Simon-Kucher,Serviços e Outros,Site da Empresa,https://www.simon-kucher.com/en/careers
 1,2026-02-19,Simpar,Serviços e Outros,Gupy,https://simpar.gupy.io
@@ -1254,7 +1254,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-08-23,Strategy&,Serviços e Outros,Site da Empresa,https://www.strategyand.pwc.com/br/pt/careers.html
 1,2026-07-18,Stryker,Saúde,Workday,https://stryker.wd1.myworkdayjobs.com/StrykerCareers
 0,2026-07-18,Sumitomo Chemical,Agro e Alimentos,Site da Empresa,https://www.sumitomo-chem.co.jp/careers
-1,2026-02-20,Super Nosso,Serviços e Outros,Recrut.ai,https://supernosso.recrut.ai
+0,2026-02-20,Super Nosso,Serviços e Outros,Recrut.ai,https://supernosso.recrut.ai
 1,2026-02-20,Supermercados Guanabara,Agro e Alimentos,Gupy,https://supermercadosguanabara.gupy.io
 1,2026-08-23,Supermercados Imperatriz,Varejo e Consumo,PandaPe,https://supermercadosimperatriz.pandape.infojobs.com.br
 1,2025-03-18,Supportiv,Saúde,BambooHR,https://supportiv.bamboohr.com/careers
@@ -1295,7 +1295,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-07-18,Teva,Saúde,Site da Empresa,https://www.tevapharm.com/careers
 1,2026-07-18,Thomson Reuters,Tecnologia,Workday,https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site
 1,2026-07-18,ThoughtSpot,Tecnologia,Site da Empresa,https://www.thoughtspot.com/careers
-1,2025-01-23,ThoughtWorks,Tecnologia,Greenhouse,https://boards.greenhouse.io/thoughtworks
+0,2025-01-23,ThoughtWorks,Tecnologia,Greenhouse,https://boards.greenhouse.io/thoughtworks
 1,2026-08-23,thyssenkrupp Springs & Stabilizers Brasil,Indústria,Gupy,https://thyssenkruppses.gupy.io
 1,2026-02-19,Tigre,Serviços e Outros,Gupy,https://tigre.gupy.io
 1,2026-08-23,Timenow,Construção e Imóveis,Gupy,https://time-now.gupy.io
@@ -1386,7 +1386,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 0,2026-07-18,Vallourec,Indústria,Gupy,https://vallourec.gupy.io
 1,2026-02-19,Vamos,Serviços e Outros,Gupy,https://vamos.gupy.io
 1,2026-08-23,Veeam,Tecnologia,GenericSitemap,https://careers.veeam.com
-0,2025-03-18,Veeva,Tecnologia,Lever,https://jobs.lever.co/veeva
+1,2025-03-18,Veeva,Tecnologia,Lever,https://jobs.lever.co/veeva
 1,2026-02-20,Veirano Advogados,Serviços e Outros,Gupy,https://veirano.gupy.io
 0,2026-07-18,Venturus,Tecnologia,Gupy,https://venturus.gupy.io
 1,2026-08-23,Veolia Brasil,Energia e Utilities,Gupy,https://carreirasveo.gupy.io
