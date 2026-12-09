@@ -1,13 +1,10 @@
 import requests
-import urllib3
-
-urllib3.disable_warnings()
 
 def is_valid_gupy(name):
     # Test both variants
     for url in [f"https://{name}.gupy.io", f"https://carreiras.gupy.io/{name}"]:
         try:
-            r = requests.get(url, timeout=3, allow_redirects=False, verify=False)
+            r = requests.get(url, timeout=3, allow_redirects=False, verify=True)
             # If valid, Gupy returns 200 directly. 
             # If invalid, Gupy returns 302 or 301 or 404.
             if r.status_code == 200:
@@ -19,7 +16,7 @@ def is_valid_gupy(name):
 def is_valid_kenoby(name):
     url = f"https://jobs.kenoby.com/{name}"
     try:
-        r = requests.get(url, timeout=3, allow_redirects=False, verify=False)
+        r = requests.get(url, timeout=3, allow_redirects=False, verify=True)
         if r.status_code == 200:
             return url
     except Exception:
@@ -29,7 +26,7 @@ def is_valid_kenoby(name):
 def is_valid_solides(name):
     url = f"https://{name}.solides.jobs"
     try:
-        r = requests.get(url, timeout=3, allow_redirects=False, verify=False)
+        r = requests.get(url, timeout=3, allow_redirects=False, verify=True)
         if r.status_code == 200:
             return url
     except Exception:
