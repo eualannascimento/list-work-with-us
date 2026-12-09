@@ -42,6 +42,5 @@ Orquestra a atualização diária/semanal do repositório: incorpora novos itens
 * Descoberta de novas empresas candidatas: ver domínio [[baseline-descoberta-expansao]].
 
 ## 7. Dívidas e riscos observados
-* `file_operations.py:save_sorted_csv` tem nome enganoso: apesar do nome, a função não ordena nada, apenas grava os dados na ordem em que chegam. A ordenação real acontece antes, em `main.py:sort_and_deduplicate`.
-* `df_operations.py:validate_url` existe e tem teste dedicado, mas não é chamada em nenhum ponto do fluxo de `main.py` nem de nenhum script em `scripts/` (confirmado por busca em todo o repositório); é código morto, candidato a remoção ou a ser conectado a algum ponto de validação de entrada.
-* `requirements.txt` lista dezenas de dependências de Jupyter/ipykernel que não aparecem nos imports de `main.py` nem de `src/py/functions/`; risco de instalação desnecessária no CI.
+* `file_operations.py:save_sorted_csv` tem nome enganoso: a função grava na ordem recebida. A ordenação acontece em `main.py:sort_and_deduplicate`.
+* `validate_url` barra URL sem http(s), com credencial ou com alvo local antes do item entrar na lista e antes da verificação HTTP.

@@ -12,10 +12,10 @@ ESTE ARQUIVO É SEU CONTEXTO MESTRE. VOCÊ DEVE SEGUIR ESTAS REGRAS EM QUALQUER 
 
 ## 2. Stack e Convenções Reais deste Projeto
 - **Linguagem:** Python 3.10 (`.python-version`). Sem framework web, sem banco de dados; estado vive em CSV/YAML versionados.
-- **Dependências:** `requirements.txt` contém pacotes não usados em produção (resíduo de Jupyter/ipykernel); ao adicionar dependência nova, confirme que ela é realmente importada antes de listá-la.
-- **Testes:** `pytest` (`pytest.ini`: `testpaths=tests`, `python_files=test_*.py`, `python_classes=Test*`). Comando: `pytest -v --tb=short`. Cobertura hoje está concentrada em `main.py` e `src/py/functions/`; o pipeline de descoberta em `scripts/` não tem teste - toda feature nova nessa área deve vir com testes desde o início.
+- **Dependências:** `requirements.txt` lista `requests`, `PyYAML`, `Unidecode`, `pytest` e as transitivas pinadas. Ao adicionar dependência nova, confirme que ela é realmente importada antes de listá-la.
+- **Testes:** `pytest` (`pytest.ini`: `testpaths=tests`, `python_files=test_*.py`, `python_classes=Test*`). Comando: `pytest -v --tb=short`. Há testes de `main.py`, `src/py/functions/`, `scoring_utils`, `segment_macro_map`, helpers de expansão e `review_pending_urls`. O restante de `scripts/` ainda não tem suíte. Feature nova nessa área deve vir com testes desde o início.
 - **Linter/formatter:** nenhum configurado hoje. Não introduza um linter novo sem alinhar com o usuário primeiro.
-- **CI:** GitHub Actions faz commit automático direto em `main` após rodar `main.py` (ver `.docs/specs/baseline-automacao-ci.md`); nenhum workflow roda `pytest` antes do commit. Ao mexer nesses workflows, considere adicionar o gate de teste.
+- **CI:** GitHub Actions roda `pytest` antes do commit automático em `main` (ver `.docs/specs/baseline-automacao-ci.md`). Pull request roda só a suíte.
 
 ## 3. Princípios de Engenharia de Software
 - **Spec-Driven Development (SDD):** Você é proibido de escrever código de produção sem antes ler ou exigir um arquivo Markdown `.md` de especificação aprovado em `.docs/specs/`.

@@ -7,7 +7,7 @@ Repositório Python que mantém uma lista curada de empresas brasileiras com por
 
 ## Stack
 * Linguagem: Python 3.10.2 (`.python-version`).
-* Dependências reais: `requests`, `pandas`, `numpy`, `Unidecode`, `pytest`. `requirements.txt` também lista dezenas de pacotes de Jupyter/ipykernel não usados em produção (ver dívida em [[baseline-pipeline-principal]]).
+* Dependências reais: `requests`, `PyYAML`, `Unidecode`, `pytest`. `pandas` e `numpy` não são importados. `PyYAML` é usado pelos scripts de descoberta.
 * Sem framework web, sem banco de dados, sem fila.
 * Serviços externos: requisições HTTP para os próprios sites de carreira das empresas (verificação de status e de conteúdo) e para `brapi.dev` (lista de ações da B3, usada na descoberta de candidatos).
 * CI: GitHub Actions (dois workflows, ver [[baseline-automacao-ci]]).
@@ -50,8 +50,9 @@ scripts/ (descoberta e expansao, dois caminhos independentes)
   Caminho paralelo (so este roda no CI):
     expand_large_companies_br.py
       -> segment_macro_map.py (to_macro)
-      -> src/py/functions/df_operations.py (clean_url)
+      -> src/py/functions/df_operations.py (clean_url, validate_url)
       -> escreve direto em src/data/input/list.csv
+      -> TLS verificado (verify=True), uma sessao por empresa
       -> NAO usa portal_verification.py nem website_verification.py
 
   Scripts de suporte isolados (auditoria/correcao, sem cadeia formal de chamada):
@@ -76,6 +77,6 @@ scripts/ (descoberta e expansao, dois caminhos independentes)
 * [[baseline-automacao-ci]]
 
 ## O que ficou fora da varredura
-* Conteúdo detalhado dos scripts de teste manual/exploratório (`test_ats_brute.py`, `test_ddg_status.py`, `test_gsearch.py`, `test_gupy_dns.py`, `test_playwright_dev.py`, `test_search.py`, `test_yahoo.py`, `playwright_scraper.py`): lidos só pelo nome, não pelo conteúdo.
+* Conteúdo detalhado dos scripts de teste manual em `scripts/manual/` (`test_ats_brute.py`, `test_ats_redirect.py`, `test_ddg_status.py`, `test_gsearch.py`, `test_gupy_dns.py`, `test_playwright_dev.py`, `test_search.py`, `test_yahoo.py`, `playwright_scraper.py`): experimentos fora da cadeia de execução. Não fazem parte do CI.
 * Conteúdo linha a linha de `audit_hygiene.py`, `apply_list_csv_audit.py`, `reconcile_urls.py`, `probe_seed_urls.py`, `update_metadata.py`, `fix_inactive_and_expand.py`, `fix_vagas.py`: lidos parcialmente, propósito confirmado mas regras internas completas não documentadas linha a linha.
 * Conteúdo de `artifacts/*.csv` e `*.json` (são saída, não código-fonte).
