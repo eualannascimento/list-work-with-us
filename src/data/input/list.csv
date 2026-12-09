@@ -34,7 +34,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-08-23,Adonai Supermercados,Varejo e Consumo,Site da Empresa,https://www.adonaisupermercados.com.br/trabalhe-conosco
 1,2026-02-19,ADP,Serviços e Outros,GenericSitemap,https://jobs.adp.com
 1,2026-07-18,Adyen,Financeiro,Greenhouse,https://boards.greenhouse.io/adyen
-1,2026-07-18,AeC,Serviços e Outros,PandaPe,https://aeccentrodecontatos.pandape.com.br
+1,2026-07-18,AeC,Serviços e Outros,PandaPé,https://aeccentrodecontatos.pandape.com.br
 1,2026-08-23,AECOM,Construção e Imóveis,Plataforma Interna,https://aecom.com/careers
 1,2026-02-20,Aegea,Serviços e Outros,Gupy,https://aegea.gupy.io
 1,2026-07-18,Aegro,Agro e Alimentos,Gupy,https://aegro.gupy.io
@@ -64,7 +64,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2025-01-19,Alice,Tecnologia,InHire,https://alice.inhire.app/vagas
 1,2026-08-23,AlixPartners,Serviços e Outros,Greenhouse,https://boards.greenhouse.io/alixpartners
 1,2026-05-21,Allcare,Saúde,Gupy,https://allcare.gupy.io
-1,2026-02-19,Allied,Serviços e Outros,PandaPe,https://allied.pandape.infojobs.com.br
+1,2026-02-19,Allied,Serviços e Outros,PandaPé,https://allied.pandape.infojobs.com.br
 1,2026-02-20,Alloha Fibra,Serviços e Outros,Gupy,https://allohafibra.gupy.io
 1,2026-02-19,Allos,Serviços e Outros,Gupy,https://carreirasallos.gupy.io
 1,2026-02-19,Alpargatas,Indústria,Gupy,https://alpargatas.gupy.io
@@ -96,15 +96,15 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-02-20,Animale Moda Br,Varejo e Consumo,Gupy,https://animale.gupy.io
 1,2025-03-18,Anthropic,Tecnologia,Greenhouse,https://boards.greenhouse.io/anthropic
 1,2026-05-21,Aon,Financeiro,TeamTailor,https://aon.teamtailor.com/jobs.json
-1,2026-07-18,Aperam,Indústria,OracleCloud,https://hdhy.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/pt-BR/sites/AperamCareerSite/jobs
+1,2026-07-18,Aperam,Indústria,Oracle Cloud,https://hdhy.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/pt-BR/sites/AperamCareerSite/jobs
 1,2026-02-19,Apple,Tecnologia,Site da Empresa,https://www.apple.com/careers/br
-1,2026-08-23,Applus+,Serviços e Outros,PandaPe,https://applusqualitec.pandape.infojobs.com.br
+1,2026-08-23,Applus+,Serviços e Outros,PandaPé,https://applusqualitec.pandape.infojobs.com.br
 1,2026-07-18,Apsen,Saúde,Vagas,https://trabalheconosco.vagas.com.br/apsen
 1,2026-07-18,Aptiv,Indústria,Site da Empresa,https://www.aptiv.com/careers
 0,2026-07-18,Aquarela,Tecnologia,Gupy,https://aquarela.gupy.io
 1,2026-07-18,Aquiris,Mídia e Entretenimento,Avature,https://www.epicgames.com/site/en-US/careers
 1,2026-02-20,Aramis,Serviços e Outros,Gupy,https://aramis.gupy.io
-1,2026-08-23,Arcadis,Construção e Imóveis,OracleCloud,https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs
+1,2026-08-23,Arcadis,Construção e Imóveis,Oracle Cloud,https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs
 1,2026-02-20,ArcelorMittal Tuper Brasil,Indústria,Gupy,https://tuper.gupy.io
 1,2026-02-20,Arco Educação,Educação,Greenhouse,https://boards.greenhouse.io/arcoeducacao
 1,2026-02-19,Arcos Dorados (McDonald s),Serviços e Outros,Gupy,https://corporativomc.gupy.io
@@ -207,7 +207,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-08-23,Blue3 Investimentos,Financeiro,Gupy,https://vemserblue3.gupy.io
 1,2023-02-26,BMG,Financeiro,Gupy,https://bmg.gupy.io
 1,2023-02-26,BMW Group Brasil,Indústria,Gupy,https://bmw.gupy.io
-1,2026-08-23,BNY,Financeiro,OracleCloud,https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs
+1,2026-08-23,BNY,Financeiro,Oracle Cloud,https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs
 1,2026-08-23,BoaVista SCPC,Tecnologia,Gupy,https://boavista.gupy.io
 1,2026-05-21,Bobs,Serviços e Outros,Gupy,https://bobs.gupy.io
 1,2026-07-18,Boehringer Ingelheim,Saúde,SuccessFactors,https://jobs.boehringer-ingelheim.com/search/?q=
@@ -259,7 +259,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 0,2025-01-23,Caoa,Indústria,Gupy,https://caoa.gupy.io
 1,2025-01-20,Capco,Serviços e Outros,Greenhouse,https://boards.greenhouse.io/capco
 1,2026-05-21,Capemisa,Financeiro,Gupy,https://capemisa.gupy.io
-0,2026-07-18,Care Plus,Saúde,PandaPe,https://careplus.pandape.infojobs.com.br
+0,2026-07-18,Care Plus,Saúde,PandaPé,https://careplus.pandape.infojobs.com.br
 1,2026-02-19,Cargill,Serviços e Outros,SuccessFactors,https://jobs.cargill.com/search/?q=
 1,2026-02-19,CargoX,Serviços e Outros,Site da Empresa,https://cargox.com.br
 1,2026-02-20,Casa Di Conti,Serviços e Outros,Gupy,https://casadiconti.gupy.io
@@ -285,7 +285,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 0,2026-08-23,CGI Software,Serviços e Outros,Site da Empresa,https://site.webcgi.com.br/carreiras
 1,2026-08-23,ChartHop,Tecnologia,Ashby,https://jobs.ashbyhq.com/charthop
 1,2026-06-05,Chiesi,Saúde,Site da Empresa,https://www.chiesi.com.br/carreiras
-1,2026-07-18,Chubb,Financeiro,OracleCloud,https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs
+1,2026-07-18,Chubb,Financeiro,Oracle Cloud,https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs
 1,2024-11-22,CI&T,Tecnologia,Lever,https://jobs.lever.co/ciandt
 1,2026-02-20,CIEE SC,Serviços e Outros,Gupy,https://cieesc.gupy.io
 1,2025-12-26,Cielo,Financeiro,InHire,https://cielo.inhire.app/vagas
@@ -328,7 +328,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-07-18,Comerc Energia,Energia e Utilities,Gupy,https://comerc.gupy.io
 1,2026-07-18,Comgás,Energia e Utilities,Gupy,https://vemsercomgas.gupy.io
 1,2026-08-23,CommScope,Tecnologia,Plataforma Interna,https://jobs.commscope.com/content/Our-Company/?locale=pt_BR
-1,2026-07-18,Compass Group (GRSA),Serviços e Outros,PandaPe,https://grsa.pandape.infojobs.com.br
+1,2026-07-18,Compass Group (GRSA),Serviços e Outros,PandaPé,https://grsa.pandape.infojobs.com.br
 1,2026-05-21,Compass UOL,Tecnologia,Gupy,https://compassuol.gupy.io
 1,2026-06-05,Concentrix,Serviços e Outros,Workday,https://cnx.wd1.myworkdayjobs.com/external_global
 1,2026-08-23,Concremat,Construção e Imóveis,Vagas,https://trabalheconosco.vagas.com.br/concremat
@@ -365,7 +365,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-05-21,Cred-System,Financeiro,Gupy,https://credsystem.gupy.io
 1,2026-02-20,Credcrea (Ailos),Financeiro,Gupy,https://credcrea.gupy.io
 1,2026-08-23,Crédit Agricole CIB,Financeiro,Site da Empresa,https://www.ca-cib.com/careers
-1,2026-05-20,Crefisa,Financeiro,PandaPe,https://crefisaeempresasparceiras.pandape.com.br
+1,2026-05-20,Crefisa,Financeiro,PandaPé,https://crefisaeempresasparceiras.pandape.com.br
 0,2026-07-18,Cresol,Financeiro,Gupy,https://cresol.gupy.io
 1,2026-02-20,Cris Barros,Serviços e Outros,Gupy,https://crisbarros.gupy.io
 1,2026-02-20,Cristália,Saúde,Gupy,https://cristalia.gupy.io
@@ -379,7 +379,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-05-21,Cultura Inglesa,Educação,Gupy,https://culturainglesa.gupy.io
 1,2026-07-18,Cummins,Indústria,Site da Empresa,https://careers.cummins.com
 1,2026-02-19,Cury,Serviços e Outros,Gupy,https://cury.gupy.io
-1,2026-08-23,Cushman & Wakefield,Serviços e Outros,PandaPe,https://cushmanwakefield.pandape.infojobs.com.br/Vacancies
+1,2026-08-23,Cushman & Wakefield,Serviços e Outros,PandaPé,https://cushmanwakefield.pandape.infojobs.com.br/Vacancies
 1,2026-02-19,CVC Corp,Serviços e Outros,Gupy,https://cvccorp.gupy.io
 1,2023-02-26,CVP (Caixa Vida e Previdência),Serviços e Outros,Gupy,https://caixavidaeprevidencia.gupy.io
 1,2026-02-19,Cyrela,Serviços e Outros,Gupy,https://cyrela.gupy.io
@@ -407,16 +407,16 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2025-01-19,Decathlon,Serviços e Outros,Gupy,https://carreirasdecathlon.gupy.io
 0,2026-02-19,Delivery Much,Logística e Mobilidade,Gupy,https://deliverymuch.gupy.io
 1,2026-02-19,Dell,Tecnologia,Site da Empresa,https://jobs.dell.com/en
-1,2026-06-06,Dell Brasil,Tecnologia,OracleCloud,https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs
+1,2026-06-06,Dell Brasil,Tecnologia,Oracle Cloud,https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs
 1,2025-01-20,Deloitte,Serviços e Outros,InHire,https://deloitte.inhire.app/vagas
 1,2026-02-19,Delta Air Lines,Serviços e Outros,Avature,https://delta.avature.net/en_US/careers
 1,2026-07-18,Denso,Indústria,Site da Empresa,https://www.denso.com/careers
 1,2026-02-19,Desinchá,Serviços e Outros,Site da Empresa,https://www.desincha.com.br/pages/trabalhe-conosco
-1,2026-02-19,Desktop,Serviços e Outros,PandaPe,https://desktopinternet.pandape.infojobs.com.br
+1,2026-02-19,Desktop,Serviços e Outros,PandaPé,https://desktopinternet.pandape.infojobs.com.br
 1,2026-08-23,Deutsche Bank,Financeiro,Plataforma Interna,https://careers.db.com
 1,2026-02-19,Dexco,Indústria,Gupy,https://dexco.gupy.io
 1,2026-07-18,DHL,Logística e Mobilidade,Site da Empresa,https://careers.dhl.com
-1,2026-07-18,DIA,Varejo e Consumo,PandaPe,https://diabrasil.pandape.infojobs.com.br
+1,2026-07-18,DIA,Varejo e Consumo,PandaPé,https://diabrasil.pandape.infojobs.com.br
 1,2026-06-05,Diageo,Serviços e Outros,Workday,https://diageo.wd3.myworkdayjobs.com/Diageo_Careers
 1,2025-03-18,Digibee,Tecnologia,Gupy,https://digibee.gupy.io
 1,2026-07-18,Digital Innovation One,Educação,Site da Empresa,https://www.dio.me
@@ -532,7 +532,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2025-01-20,Ford,Indústria,Oracle Cloud,https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs
 1,2026-08-23,Forno de Minas,Agro e Alimentos,Gupy,https://fornodeminas.gupy.io
 1,2026-08-23,Fortbras,Varejo e Consumo,Gupy,https://fortbras.gupy.io
-1,2026-02-19,Fortinet,Tecnologia,OracleCloud,https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs
+1,2026-02-19,Fortinet,Tecnologia,Oracle Cloud,https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs
 1,2026-02-20,Fortlev,Indústria,Gupy,https://fortlev.gupy.io
 0,2026-07-18,Foundever,Serviços e Outros,Gupy,https://foundever.gupy.io
 1,2026-02-19,Four Seasons Hotels,Serviços e Outros,Workday,https://fourseasons.wd3.myworkdayjobs.com/Search
@@ -553,7 +553,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-02-20,Fundação Pedro Paes Mendonça,Serviços e Outros,Gupy,https://fppm.gupy.io
 1,2025-01-23,Fundação São Paulo (FUNDASP),Educação,Gupy,https://fundasp.gupy.io
 0,2026-07-18,Furukawa,Indústria,Gupy,https://furukawa.gupy.io
-1,2026-08-23,G4S Brasil,Serviços e Outros,PandaPe,https://g4s.pandape.infojobs.com.br
+1,2026-08-23,G4S Brasil,Serviços e Outros,PandaPé,https://g4s.pandape.infojobs.com.br
 1,2026-02-19,Gafisa,Serviços e Outros,Gupy,https://gafisa.gupy.io
 1,2026-07-18,Galderma,Saúde,Workday,https://galderma.wd3.myworkdayjobs.com/External
 1,2024-09-01,Gamers Club,Mídia e Entretenimento,Gupy,https://gamersclub.gupy.io
@@ -573,7 +573,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-02-19,Getnet,Financeiro,Gupy,https://vagasgetnet.gupy.io
 1,2025-04-20,GFT Tecnologia,Serviços e Outros,SuccessFactors,https://jobs.gft.com
 0,2026-07-18,Gi Group,Serviços e Outros,Gupy,https://gigroup.gupy.io
-1,2025-03-18,Gigster,Tecnologia,Teamtailor,https://virtasant.teamtailor.com/jobs.json
+1,2025-03-18,Gigster,Tecnologia,TeamTailor,https://virtasant.teamtailor.com/jobs.json
 1,2026-08-23,Giraffas,Mídia e Entretenimento,PandaPé,https://giraffasadministradoradefranquiasa.pandape.infojobs.com.br
 1,2026-02-19,GitHub,Tecnologia,Site da Empresa,https://github.com/about/careers
 1,2026-07-18,GitLab,Tecnologia,Greenhouse,https://boards.greenhouse.io/gitlab
@@ -582,7 +582,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2023-02-26,Globo,Serviços e Outros,Gupy,https://globo.gupy.io
 0,2026-05-21,Glória,Serviços e Outros,TeamTailor,https://gloria.teamtailor.com
 1,2026-07-18,GLP,Logística e Mobilidade,Site da Empresa,https://www.glp.com/careers
-1,2025-01-23,GM Financial,Serviços e Outros,OracleCloud,https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs
+1,2025-01-23,GM Financial,Serviços e Outros,Oracle Cloud,https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs
 1,2023-02-26,GOL Linhas Aéreas,Serviços e Outros,Gupy,https://golcarreiras.gupy.io
 1,2026-08-23,Goldman Sachs,Financeiro,Site da Empresa,https://www.goldmansachs.com/worldwide/brazil/careers
 1,2026-07-18,Goodyear,Indústria,Workday,https://goodyear.wd1.myworkdayjobs.com/GoodyearCareers
@@ -614,14 +614,14 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 0,2026-07-18,Grupo DPSP,Saúde,Gupy,https://dpsp.gupy.io
 1,2026-05-21,Grupo Estado,Serviços e Outros,Gupy,https://grupoestado.gupy.io
 1,2026-08-23,Grupo GP,Serviços e Outros,Site da Empresa,https://www.grupogp.com/trabalhe-conosco
-1,2026-08-23,Grupo GPS,Serviços e Outros,PandaPe,https://gpssa.pandape.infojobs.com.br
+1,2026-08-23,Grupo GPS,Serviços e Outros,PandaPé,https://gpssa.pandape.infojobs.com.br
 1,2025-01-23,Grupo Habib's,Serviços e Outros,PandaPé,https://grupohabibs.pandape.infojobs.com.br
 1,2026-08-23,Grupo HTB,Construção e Imóveis,Gupy,https://htb.gupy.io
 1,2026-08-23,Grupo JCPM,Mídia e Entretenimento,Gupy,https://grupojcpm.gupy.io
 1,2026-08-23,Grupo Koch,Varejo e Consumo,Recrut.ai,https://grupokoch.jobs.recrut.ai
 1,2023-02-26,Grupo L'Occitane,Serviços e Outros,Gupy,https://sejaloccitane.gupy.io
 1,2026-02-20,Grupo Marilan,Serviços e Outros,Gupy,https://marilan.gupy.io
-1,2026-02-19,Grupo Mateus,Serviços e Outros,OracleCloud,https://fa-exvn-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/pt-BR/sites/CX_1/jobs
+1,2026-02-19,Grupo Mateus,Serviços e Outros,Oracle Cloud,https://fa-exvn-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/pt-BR/sites/CX_1/jobs
 1,2026-08-23,Grupo Moura,Serviços e Outros,Gupy,https://grupomoura.gupy.io
 1,2026-02-20,Grupo Nós,Serviços e Outros,Gupy,https://gruponos.gupy.io
 1,2026-08-23,Grupo Orizonti,Saúde,TOTVS Atrai,https://atracaodetalentos.totvs.app/grupoorizonti/extended
@@ -673,10 +673,10 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-07-18,Hershey's,Agro e Alimentos,SuccessFactors,https://careers.thehersheycompany.com/search/?q=
 0,2026-05-21,Hewlett Packard Enterprise,Tecnologia,TeamTailor,https://hewlettpackardenterprise.teamtailor.com
 1,2026-02-19,Hidrovias do Brasil,Serviços e Outros,Gupy,https://hidrovias.gupy.io
-1,2026-02-19,Hilton,Serviços e Outros,OracleCloud,https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs
+1,2026-02-19,Hilton,Serviços e Outros,Oracle Cloud,https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs
 1,2026-02-19,Hinode,Serviços e Outros,Gupy,https://grupohinode.gupy.io
 1,2025-01-19,Honda,Indústria,Gupy,https://honda.gupy.io
-1,2026-07-18,Honeywell,Indústria,OracleCloud,https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs
+1,2026-07-18,Honeywell,Indústria,Oracle Cloud,https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs
 1,2026-02-19,Hootsuite,Tecnologia,Greenhouse,https://boards.greenhouse.io/hootsuite
 1,2026-02-19,Hopper,Serviços e Outros,Ashby,https://jobs.ashbyhq.com/hopper
 0,2026-07-18,Hortifruti Natural da Terra,Varejo e Consumo,Gupy,https://hortifrutinaturaldaterra.gupy.io
@@ -687,7 +687,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-08-23,Hospital Madre Teresa,Saúde,Site da Empresa,https://www.hospitalmadreteresa.org.br/trabalhe-conosco
 1,2026-02-20,Hospital Moinhos de Vento,Saúde,Gupy,https://hospitalmoinhos.gupy.io
 1,2026-05-21,Hospital Oswaldo Cruz,Saúde,Gupy,https://hospitaloswaldocruz.gupy.io
-1,2026-08-23,Hospital Pequeno Príncipe,Saúde,PandaPe,https://hospitalpequenoprincipe.pandape.infojobs.com.br
+1,2026-08-23,Hospital Pequeno Príncipe,Saúde,PandaPé,https://hospitalpequenoprincipe.pandape.infojobs.com.br
 1,2026-08-23,Hospital Santa Catarina Paulista,Saúde,PandaPé,https://redesantacatarinahospitalsantacatarinapaulista.pandape.infojobs.com.br
 1,2026-08-23,Hospital São Camilo,Saúde,Site da Empresa,https://www.hospitalsaocamilo.org.br/trabalhe-conosco
 1,2026-05-21,Hospital São Lucas,Saúde,Gupy,https://hospitalsaolucas.gupy.io
@@ -696,7 +696,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-07-18,HP Inc.,Tecnologia,Site da Empresa,https://jobs.hp.com
 1,2026-05-21,HPE,Tecnologia,Gupy,https://hpe.gupy.io
 1,2026-08-23,HSBC,Financeiro,Site da Empresa,https://www.hsbc.com/careers
-1,2026-07-18,Huawei,Tecnologia,Teamtailor,https://huawei.teamtailor.com
+1,2026-07-18,Huawei,Tecnologia,TeamTailor,https://huawei.teamtailor.com
 1,2026-02-19,HubSpot,Tecnologia,Site da Empresa,https://www.hubspot.com/careers
 0,2026-07-18,Huggy,Tecnologia,Gupy,https://huggy.gupy.io
 0,2026-07-18,Hurb,Serviços e Outros,Gupy,https://hurb.gupy.io
@@ -744,7 +744,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-02-20,iPlace,Serviços e Outros,Gupy,https://iplace.gupy.io
 0,2026-05-21,IPSEN,Saúde,TeamTailor,https://ipsen.teamtailor.com
 1,2025-01-20,IQVIA,Serviços e Outros,Workday,https://iqvia.wd1.myworkdayjobs.com/IQVIA
-1,2026-08-23,Iron Mountain,Serviços e Outros,PandaPe,https://ironmountain.pandape.infojobs.com.br
+1,2026-08-23,Iron Mountain,Serviços e Outros,PandaPé,https://ironmountain.pandape.infojobs.com.br
 1,2026-02-19,Isa CTEEP,Serviços e Outros,Gupy,https://isaenergiabrasil.gupy.io
 1,2025-01-19,Isaac,Financeiro,Greenhouse,https://boards.greenhouse.io/isaac
 0,2026-07-18,ISS,Serviços e Outros,Gupy,https://issworld.gupy.io
@@ -763,14 +763,14 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-02-19,JD.com,Serviços e Outros,Site da Empresa,https://corporate.jd.com/careers
 1,2026-02-19,Jequiti,Serviços e Outros,Gupy,https://jequiti.gupy.io
 1,2026-02-19,JHSF,Serviços e Outros,Gupy,https://jhsf.gupy.io
-1,2026-08-23,JLL,Serviços e Outros,PandaPe,https://jll.pandape.infojobs.com.br
+1,2026-08-23,JLL,Serviços e Outros,PandaPé,https://jll.pandape.infojobs.com.br
 1,2025-01-19,John Deere,Indústria,Eightfold,https://johndeere.eightfold.ai/careers
 1,2026-02-19,Johnson & Johnson,Saúde,Workday,https://jj.wd5.myworkdayjobs.com/JJ
 1,2025-03-22,JPMorgan Chase,Financeiro,Oracle Cloud,https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs
 1,2026-02-19,JSL,Serviços e Outros,Gupy,https://jsl.gupy.io
 1,2025-01-19,JusBrasil,Tecnologia,Greenhouse,https://boards.greenhouse.io/jusbrasil
 1,2026-08-23,Justos,Financeiro,Site da Empresa,https://www.justos.com.br/carreiras
-1,2026-02-19,Kalunga,Serviços e Outros,PandaPe,https://kalunga.pandape.infojobs.com.br
+1,2026-02-19,Kalunga,Serviços e Outros,PandaPé,https://kalunga.pandape.infojobs.com.br
 1,2026-07-18,Kamino,Financeiro,Gupy,https://kamino.gupy.io
 1,2026-02-19,Kanastra,Financeiro,InHire,https://kanastra.inhire.app/vagas
 1,2026-08-23,Kantar,Tecnologia,Plataforma Interna,https://careers.kantar.com/br/job-search
@@ -818,7 +818,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2025-03-18,Launchpad Technologies,Tecnologia,Greenhouse,https://job-boards.greenhouse.io/launchpadtechnologiesinc
 0,2026-07-18,Lavoro,Agro e Alimentos,Gupy,https://lavoro.gupy.io
 1,2026-08-23,Layer Up,Serviços e Outros,Gupy,https://layerup.gupy.io
-1,2026-08-23,Lazard,Financeiro,OracleCloud,https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs
+1,2026-08-23,Lazard,Financeiro,Oracle Cloud,https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs
 1,2026-02-20,Le Biscuit Varejo,Varejo e Consumo,Gupy,https://lebiscuit.gupy.io
 1,2025-01-23,LEGO,Tecnologia,Workday,https://lego.wd103.myworkdayjobs.com/LEGO_External
 1,2026-02-19,Lenovo,Tecnologia,Site da Empresa,https://jobs.lenovo.com
@@ -849,7 +849,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-02-19,Logitech,Tecnologia,Workday,https://logitech.wd5.myworkdayjobs.com/Logitech
 1,2026-08-23,Lojas Besni,Varejo e Consumo,Gupy,https://besni.gupy.io
 1,2026-08-23,Lojas Colombo,Varejo e Consumo,PandaPé,https://lojascolombo.pandape.infojobs.com.br
-1,2026-02-19,Lojas Quero-Quero,Varejo e Consumo,PandaPe,https://lojasqueroquero.pandape.infojobs.com.br
+1,2026-02-19,Lojas Quero-Quero,Varejo e Consumo,PandaPé,https://lojasqueroquero.pandape.infojobs.com.br
 1,2026-08-23,Lojas REDE,Varejo e Consumo,PandaPé,https://lojasrede.pandape.infojobs.com.br
 1,2025-01-19,Lojas Renner S.A.,Varejo e Consumo,Gupy,https://encantech.gupy.io
 1,2026-08-23,Lojas Torra,Varejo e Consumo,Gupy,https://lojastorra.gupy.io
@@ -865,7 +865,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-02-19,M. Dias Branco,Serviços e Outros,Gupy,https://mdiasbranco.gupy.io
 1,2026-02-19,Mackenzie,Educação,Site da Empresa,https://mackenzie.br/trabalhe-conosco
 1,2026-08-23,Macquarie,Financeiro,Site da Empresa,https://www.macquarie.com/careers
-1,2026-07-18,Maersk,Logística e Mobilidade,Teamtailor,https://maersk.teamtailor.com
+1,2026-07-18,Maersk,Logística e Mobilidade,TeamTailor,https://maersk.teamtailor.com
 1,2026-08-23,MAG Seguros,Financeiro,Gupy,https://oportunidadesmagseguros.gupy.io
 1,2026-02-19,Magalu,Serviços e Outros,InHire,https://magazineluiza.inhire.app
 1,2026-08-23,Mahindra Brasil,Indústria,Gupy,https://mahindra.gupy.io
@@ -878,7 +878,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-07-18,Marelli,Indústria,SuccessFactors,https://jobs.marelli.com/search/?q=
 1,2026-02-20,Maria Filó Moda Br,Varejo e Consumo,Gupy,https://mariafilo.gupy.io
 1,2026-02-20,Marisol,Serviços e Outros,Gupy,https://marisol.gupy.io
-1,2026-02-19,Marriott International,Serviços e Outros,OracleCloud,https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs
+1,2026-02-19,Marriott International,Serviços e Outros,Oracle Cloud,https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs
 1,2026-07-18,Mars,Agro e Alimentos,Site da Empresa,https://careers.mars.com
 1,2026-08-23,Marsh,Financeiro,Plataforma Interna,https://careers.marsh.com/br/pt
 1,2026-02-19,Mart Minas,Serviços e Outros,Recrut.ai,https://martminasedom.jobs.recrut.ai/#openings
@@ -925,7 +925,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-02-19,MJV,Serviços e Outros,InHire,https://mjv.inhire.app/vagas
 1,2026-05-21,MOB,Serviços e Outros,TeamTailor,https://mob.teamtailor.com/jobs.json
 1,2026-02-20,Mobit Tecnologia,Serviços e Outros,Gupy,https://mobit.gupy.io
-1,2026-02-19,Mobly,Serviços e Outros,PandaPe,https://mobly.pandape.com.br
+1,2026-02-19,Mobly,Serviços e Outros,PandaPé,https://mobly.pandape.com.br
 1,2026-08-23,Mococa,Agro e Alimentos,Burh,https://burh.com.br/carreiras/mococa
 1,2026-07-18,monday.com,Tecnologia,Site da Empresa,https://monday.com/careers
 1,2026-02-20,Mondelez Brasil,Serviços e Outros,Gupy,https://mondelez.gupy.io
@@ -1012,7 +1012,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-02-19,Omie,Tecnologia,Gupy,https://carreirasomie.gupy.io
 1,2026-08-23,Omint,Saúde,Gupy,https://omint.gupy.io
 1,2026-05-20,Omni,Financeiro,Gupy,https://vemseromni.gupy.io
-0,2025-03-18,ONR – Registro de Imóveis Eletrônico,Serviços e Outros,Quickin,https://jobs.quickin.io/registradores/jobs
+0,2025-03-18,ONR - Registro de Imóveis Eletrônico,Serviços e Outros,Quickin,https://jobs.quickin.io/registradores/jobs
 0,2026-07-18,Open English,Educação,Site da Empresa,https://www.openenglish.com/careers
 1,2026-08-23,OpenText,Tecnologia,GenericSitemap,https://careers.opentext.com
 1,2026-05-21,Opportunity,Financeiro,Gupy,https://opportunity.gupy.io
@@ -1153,7 +1153,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2025-03-18,Ryanair,Serviços e Outros,SuccessFactors,https://jobs.ryanair.com/search/?q=
 1,2026-08-23,Sabará Hospital Infantil,Saúde,Gupy,https://sabarahospitalinfantil.gupy.io
 1,2026-02-19,Sabesp,Serviços e Outros,Gupy,https://vemprasabesp.gupy.io
-1,2026-08-23,Sacyr,Construção e Imóveis,Teamtailor,https://sacyr.teamtailor.com
+1,2026-08-23,Sacyr,Construção e Imóveis,TeamTailor,https://sacyr.teamtailor.com
 1,2023-07-05,Safra,Financeiro,Gupy,https://venhasersafra.gupy.io
 1,2026-08-23,SailPoint,Tecnologia,Workday,https://sailpoint.wd1.myworkdayjobs.com/sailpoint/job/remote-brazil/customer-success-manager_r012948-1
 0,2026-07-18,Saint-Gobain,Indústria,Gupy,https://saintgobain.gupy.io
@@ -1180,7 +1180,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2024-03-12,Scania Latin America,Serviços e Outros,Gupy,https://scania.gupy.io
 1,2026-07-18,Schaeffler,Indústria,SuccessFactors,https://jobs.schaeffler.com/search/?q=
 1,2026-06-06,Schneider Electric Brasil,Indústria,Site da Empresa,https://careers.se.com
-1,2026-08-23,Schroders,Financeiro,OracleCloud,https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs
+1,2026-08-23,Schroders,Financeiro,Oracle Cloud,https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs
 1,2026-02-19,Sebrae,Serviços e Outros,Manual,https://sebrae.com.br
 1,2025-01-23,Sem Parar,Tecnologia,Gupy,https://semparar.gupy.io
 1,2025-01-20,Semantix,Tecnologia,InHire,https://semantix.inhire.app/vagas
@@ -1195,7 +1195,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-08-23,SGS,Serviços e Outros,SmartRecruiters,https://careers.smartrecruiters.com/sgs
 1,2025-03-18,Shape Digital,Tecnologia,InHire,https://shapedigital.inhire.app/vagas
 0,2026-07-18,Shein,Varejo e Consumo,Greenhouse,https://boards.greenhouse.io/shein
-1,2025-01-20,Shopee,Serviços e Outros,PandaPe,https://shopee.pandape.infojobs.com.br
+1,2025-01-20,Shopee,Serviços e Outros,PandaPé,https://shopee.pandape.infojobs.com.br
 1,2026-06-05,Shopify,Tecnologia,Site da Empresa,https://www.shopify.com/careers
 1,2026-02-20,Shoulder,Serviços e Outros,Gupy,https://shoulder.gupy.io
 0,2026-07-18,Sicoob,Financeiro,Gupy,https://sicoob.gupy.io
@@ -1256,7 +1256,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 0,2026-07-18,Sumitomo Chemical,Agro e Alimentos,Site da Empresa,https://www.sumitomo-chem.co.jp/careers
 0,2026-02-20,Super Nosso,Serviços e Outros,Recrut.ai,https://supernosso.recrut.ai
 1,2026-02-20,Supermercados Guanabara,Agro e Alimentos,Gupy,https://supermercadosguanabara.gupy.io
-1,2026-08-23,Supermercados Imperatriz,Varejo e Consumo,PandaPe,https://supermercadosimperatriz.pandape.infojobs.com.br
+1,2026-08-23,Supermercados Imperatriz,Varejo e Consumo,PandaPé,https://supermercadosimperatriz.pandape.infojobs.com.br
 1,2025-03-18,Supportiv,Saúde,BambooHR,https://supportiv.bamboohr.com/careers
 1,2026-08-23,SURA,Financeiro,Plataforma Interna,https://trabajaconnosotros.sura.com/viewalljobs/?locale=pt_BR
 1,2026-02-20,Suzano,Indústria,Gupy,https://suzano.gupy.io
@@ -1274,7 +1274,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 0,2026-07-18,Tapps Games,Mídia e Entretenimento,Gupy,https://tappsgames.gupy.io
 1,2026-07-18,Tata Consultancy Services (TCS),Tecnologia,Site da Empresa,https://www.tcs.com/careers
 1,2026-08-23,Tauá Resorts,Mídia e Entretenimento,Site da Empresa,https://tauaresorts.com.br/trabalhe-conosco
-1,2024-09-01,Team Liquid,Serviços e Outros,Teamtailor,https://teamliquid.teamtailor.com
+1,2024-09-01,Team Liquid,Serviços e Outros,TeamTailor,https://teamliquid.teamtailor.com
 1,2026-07-18,TecBan,Financeiro,Gupy,https://tecban.gupy.io
 0,2026-02-19,Tecnisa,Serviços e Outros,Gupy,https://tecnisa.gupy.io
 1,2026-02-19,Tegma,Serviços e Outros,Gupy,https://tegma.gupy.io
@@ -1300,10 +1300,10 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-02-19,Tigre,Serviços e Outros,Gupy,https://tigre.gupy.io
 1,2026-08-23,Timenow,Construção e Imóveis,Gupy,https://time-now.gupy.io
 1,2026-08-23,Tirolez,Agro e Alimentos,Gupy,https://tirolez.gupy.io
-1,2026-08-23,TK Elevator,Indústria,PandaPe,https://tkelevator.pandape.infojobs.com.br
+1,2026-08-23,TK Elevator,Indústria,PandaPé,https://tkelevator.pandape.infojobs.com.br
 1,2026-02-20,Tok&Stok,Serviços e Outros,PandaPé,https://tokstok.pandape.infojobs.com.br
 1,2026-02-19,Tokio Marine,Financeiro,Gupy,https://tokiomarine.gupy.io
-1,2026-08-23,Tora,Logística e Mobilidade,PandaPe,https://grupotora.pandape.infojobs.com.br
+1,2026-08-23,Tora,Logística e Mobilidade,PandaPé,https://grupotora.pandape.infojobs.com.br
 0,2026-07-18,Toro Investimentos,Financeiro,Gupy,https://toro.gupy.io
 0,2026-02-19,Total Express,Serviços e Outros,Gupy,https://totalexpress.gupy.io
 1,2026-06-05,TotalEnergies,Serviços e Outros,Site da Empresa,https://jobs.totalenergies.com
@@ -1322,7 +1322,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-02-19,TruckPad,Serviços e Outros,Gupy,https://truckpad.gupy.io
 1,2026-08-23,Trustly,Financeiro,Ashby,https://jobs.ashbyhq.com/trustly
 1,2026-02-19,Trybe,Tecnologia,Site da Empresa,https://www.betrybe.com
-1,2026-08-23,TTEC,Serviços e Outros,PandaPe,https://ttec.pandape.infojobs.com.br
+1,2026-08-23,TTEC,Serviços e Outros,PandaPé,https://ttec.pandape.infojobs.com.br
 1,2026-02-19,Tupy,Indústria,Gupy,https://tupy.gupy.io
 1,2026-08-23,Turner & Townsend,Construção e Imóveis,SmartRecruiters,https://careers.smartrecruiters.com/turnertownsend
 1,2026-08-23,TÜV Rheinland,Serviços e Outros,Site da Empresa,https://www.tuv.com/brasil/br/trabalhe-conosco

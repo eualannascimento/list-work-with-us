@@ -13,20 +13,19 @@ Este repositório contém uma lista com:
 <br><br>  
 ## 🔧 Processo
 O processo de atualização do README.md para acesso rápido é automatizado por meio do GitHub Actions.  
-- O fluxo de trabalho `verify-and-update-list.yml` roda em push na branch `main` e semanalmente.  
-- Ele executa `main.py`, que lê `src/data/input/list.csv` e `src/data/input/header.md`, verifica URLs em paralelo, ordena por nome e gera o `README.md`.
+- O fluxo `verify-and-update-list.yml` roda em pull request, em push na branch `main`, por disparo manual e semanalmente.
+- No pull request o CI executa `pytest`. Depois do merge, o mesmo fluxo roda `main.py`: lê `src/data/input/list.csv` e `src/data/input/header.md`, verifica as URLs, ordena por nome e gera o `README.md`.
 <br><br>
 ## 🤝 Como contribuir
-1. Faça um fork do repositório do projeto;
-2. Edite `src/data/input/new_items.csv` (ou `src/data/input/list.csv`) com suas contribuições;
-3. Abra um PR - o CI valida os links e atualiza o README.
-4. Faça o commit e o push para o seu repositório forkado.
-5. Abra um pull request (PR) para o repositório original do projeto, especificando que deseja adicionar ou editar empresas.
-6. Aguarde a revisão do PR (possíveis solicitações de alteração) e a eventual aprovação e merge.
+1. Faça um fork do repositório.
+2. Edite `src/data/input/new_items.csv` ou `src/data/input/list.csv`.
+3. Faça o commit e o push no fork.
+4. Abra um pull request. O CI roda os testes. A checagem dos links e a atualização do README ocorrem depois do merge.
+5. Aguarde a revisão e o merge.
 <br><br>
 ## 🏢 Acesso rápido
-Para obter todas as informações disponíveis, baixe `src/data/input/list.csv`.  
-Essa tabela contém somente o nome da empresa com link para o site, visando facilitar o uso via mobile.
+Para obter data de entrada e status da URL, baixe `src/data/input/list.csv`.  
+A tabela abaixo mostra o nome com link, o segmento e a plataforma.
 <br><br>
 ## 📝 Licença
 MIT. Ver [LICENSE](./LICENSE).
@@ -69,7 +68,7 @@ MIT. Ver [LICENSE](./LICENSE).
 | [Adonai Supermercados](https://www.adonaisupermercados.com.br/trabalhe-conosco) | Varejo e Consumo | Site da Empresa |
 | [ADP](https://jobs.adp.com) | Serviços e Outros | GenericSitemap |
 | [Adyen](https://boards.greenhouse.io/adyen) | Financeiro | Greenhouse |
-| [AeC](https://aeccentrodecontatos.pandape.com.br) | Serviços e Outros | PandaPe |
+| [AeC](https://aeccentrodecontatos.pandape.com.br) | Serviços e Outros | PandaPé |
 | [AECOM](https://aecom.com/careers) | Construção e Imóveis | Plataforma Interna |
 | [Aegea](https://aegea.gupy.io) | Serviços e Outros | Gupy |
 | [Aegro](https://aegro.gupy.io) | Agro e Alimentos | Gupy |
@@ -99,7 +98,7 @@ MIT. Ver [LICENSE](./LICENSE).
 | [Alice](https://alice.inhire.app/vagas) | Tecnologia | InHire |
 | [AlixPartners](https://boards.greenhouse.io/alixpartners) | Serviços e Outros | Greenhouse |
 | [Allcare](https://allcare.gupy.io) | Saúde | Gupy |
-| [Allied](https://allied.pandape.infojobs.com.br) | Serviços e Outros | PandaPe |
+| [Allied](https://allied.pandape.infojobs.com.br) | Serviços e Outros | PandaPé |
 | [Alloha Fibra](https://allohafibra.gupy.io) | Serviços e Outros | Gupy |
 | [Allos](https://carreirasallos.gupy.io) | Serviços e Outros | Gupy |
 | [Alpargatas](https://alpargatas.gupy.io) | Indústria | Gupy |
@@ -131,15 +130,15 @@ MIT. Ver [LICENSE](./LICENSE).
 | [Animale Moda Br](https://animale.gupy.io) | Varejo e Consumo | Gupy |
 | [Anthropic](https://boards.greenhouse.io/anthropic) | Tecnologia | Greenhouse |
 | [Aon](https://aon.teamtailor.com/jobs.json) | Financeiro | TeamTailor |
-| [Aperam](https://hdhy.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/pt-BR/sites/AperamCareerSite/jobs) | Indústria | OracleCloud |
+| [Aperam](https://hdhy.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/pt-BR/sites/AperamCareerSite/jobs) | Indústria | Oracle Cloud |
 | [Apple](https://www.apple.com/careers/br) | Tecnologia | Site da Empresa |
-| [Applus+](https://applusqualitec.pandape.infojobs.com.br) | Serviços e Outros | PandaPe |
+| [Applus+](https://applusqualitec.pandape.infojobs.com.br) | Serviços e Outros | PandaPé |
 | [Apsen](https://trabalheconosco.vagas.com.br/apsen) | Saúde | Vagas |
 | [Aptiv](https://www.aptiv.com/careers) | Indústria | Site da Empresa |
 | [Aquarela](https://aquarela.gupy.io) | Tecnologia | Gupy |
 | [Aquiris](https://www.epicgames.com/site/en-US/careers) | Mídia e Entretenimento | Avature |
 | [Aramis](https://aramis.gupy.io) | Serviços e Outros | Gupy |
-| [Arcadis](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs) | Construção e Imóveis | OracleCloud |
+| [Arcadis](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs) | Construção e Imóveis | Oracle Cloud |
 | [ArcelorMittal Tuper Brasil](https://tuper.gupy.io) | Indústria | Gupy |
 | [Arco Educação](https://boards.greenhouse.io/arcoeducacao) | Educação | Greenhouse |
 | [Arcos Dorados (McDonald s)](https://corporativomc.gupy.io) | Serviços e Outros | Gupy |
@@ -242,7 +241,7 @@ MIT. Ver [LICENSE](./LICENSE).
 | [Blue3 Investimentos](https://vemserblue3.gupy.io) | Financeiro | Gupy |
 | [BMG](https://bmg.gupy.io) | Financeiro | Gupy |
 | [BMW Group Brasil](https://bmw.gupy.io) | Indústria | Gupy |
-| [BNY](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs) | Financeiro | OracleCloud |
+| [BNY](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs) | Financeiro | Oracle Cloud |
 | [BoaVista SCPC](https://boavista.gupy.io) | Tecnologia | Gupy |
 | [Bobs](https://bobs.gupy.io) | Serviços e Outros | Gupy |
 | [Boehringer Ingelheim](https://jobs.boehringer-ingelheim.com/search/?q=) | Saúde | SuccessFactors |
@@ -294,7 +293,7 @@ MIT. Ver [LICENSE](./LICENSE).
 | [Caoa](https://caoa.gupy.io) | Indústria | Gupy |
 | [Capco](https://boards.greenhouse.io/capco) | Serviços e Outros | Greenhouse |
 | [Capemisa](https://capemisa.gupy.io) | Financeiro | Gupy |
-| [Care Plus](https://careplus.pandape.infojobs.com.br) | Saúde | PandaPe |
+| [Care Plus](https://careplus.pandape.infojobs.com.br) | Saúde | PandaPé |
 | [Cargill](https://jobs.cargill.com/search/?q=) | Serviços e Outros | SuccessFactors |
 | [CargoX](https://cargox.com.br) | Serviços e Outros | Site da Empresa |
 | [Casa Di Conti](https://casadiconti.gupy.io) | Serviços e Outros | Gupy |
@@ -320,7 +319,7 @@ MIT. Ver [LICENSE](./LICENSE).
 | [CGI Software](https://site.webcgi.com.br/carreiras) | Serviços e Outros | Site da Empresa |
 | [ChartHop](https://jobs.ashbyhq.com/charthop) | Tecnologia | Ashby |
 | [Chiesi](https://www.chiesi.com.br/carreiras) | Saúde | Site da Empresa |
-| [Chubb](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs) | Financeiro | OracleCloud |
+| [Chubb](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs) | Financeiro | Oracle Cloud |
 | [CI&T](https://jobs.lever.co/ciandt) | Tecnologia | Lever |
 | [CIEE SC](https://cieesc.gupy.io) | Serviços e Outros | Gupy |
 | [Cielo](https://cielo.inhire.app/vagas) | Financeiro | InHire |
@@ -363,7 +362,7 @@ MIT. Ver [LICENSE](./LICENSE).
 | [Comerc Energia](https://comerc.gupy.io) | Energia e Utilities | Gupy |
 | [Comgás](https://vemsercomgas.gupy.io) | Energia e Utilities | Gupy |
 | [CommScope](https://jobs.commscope.com/content/Our-Company/?locale=pt_BR) | Tecnologia | Plataforma Interna |
-| [Compass Group (GRSA)](https://grsa.pandape.infojobs.com.br) | Serviços e Outros | PandaPe |
+| [Compass Group (GRSA)](https://grsa.pandape.infojobs.com.br) | Serviços e Outros | PandaPé |
 | [Compass UOL](https://compassuol.gupy.io) | Tecnologia | Gupy |
 | [Concentrix](https://cnx.wd1.myworkdayjobs.com/external_global) | Serviços e Outros | Workday |
 | [Concremat](https://trabalheconosco.vagas.com.br/concremat) | Construção e Imóveis | Vagas |
@@ -400,7 +399,7 @@ MIT. Ver [LICENSE](./LICENSE).
 | [Cred-System](https://credsystem.gupy.io) | Financeiro | Gupy |
 | [Credcrea (Ailos)](https://credcrea.gupy.io) | Financeiro | Gupy |
 | [Crédit Agricole CIB](https://www.ca-cib.com/careers) | Financeiro | Site da Empresa |
-| [Crefisa](https://crefisaeempresasparceiras.pandape.com.br) | Financeiro | PandaPe |
+| [Crefisa](https://crefisaeempresasparceiras.pandape.com.br) | Financeiro | PandaPé |
 | [Cresol](https://cresol.gupy.io) | Financeiro | Gupy |
 | [Cris Barros](https://crisbarros.gupy.io) | Serviços e Outros | Gupy |
 | [Cristália](https://cristalia.gupy.io) | Saúde | Gupy |
@@ -414,7 +413,7 @@ MIT. Ver [LICENSE](./LICENSE).
 | [Cultura Inglesa](https://culturainglesa.gupy.io) | Educação | Gupy |
 | [Cummins](https://careers.cummins.com) | Indústria | Site da Empresa |
 | [Cury](https://cury.gupy.io) | Serviços e Outros | Gupy |
-| [Cushman & Wakefield](https://cushmanwakefield.pandape.infojobs.com.br/Vacancies) | Serviços e Outros | PandaPe |
+| [Cushman & Wakefield](https://cushmanwakefield.pandape.infojobs.com.br/Vacancies) | Serviços e Outros | PandaPé |
 | [CVC Corp](https://cvccorp.gupy.io) | Serviços e Outros | Gupy |
 | [CVP (Caixa Vida e Previdência)](https://caixavidaeprevidencia.gupy.io) | Serviços e Outros | Gupy |
 | [Cyrela](https://cyrela.gupy.io) | Serviços e Outros | Gupy |
@@ -442,16 +441,16 @@ MIT. Ver [LICENSE](./LICENSE).
 | [Decathlon](https://carreirasdecathlon.gupy.io) | Serviços e Outros | Gupy |
 | [Delivery Much](https://deliverymuch.gupy.io) | Logística e Mobilidade | Gupy |
 | [Dell](https://jobs.dell.com/en) | Tecnologia | Site da Empresa |
-| [Dell Brasil](https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs) | Tecnologia | OracleCloud |
+| [Dell Brasil](https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs) | Tecnologia | Oracle Cloud |
 | [Deloitte](https://deloitte.inhire.app/vagas) | Serviços e Outros | InHire |
 | [Delta Air Lines](https://delta.avature.net/en_US/careers) | Serviços e Outros | Avature |
 | [Denso](https://www.denso.com/careers) | Indústria | Site da Empresa |
 | [Desinchá](https://www.desincha.com.br/pages/trabalhe-conosco) | Serviços e Outros | Site da Empresa |
-| [Desktop](https://desktopinternet.pandape.infojobs.com.br) | Serviços e Outros | PandaPe |
+| [Desktop](https://desktopinternet.pandape.infojobs.com.br) | Serviços e Outros | PandaPé |
 | [Deutsche Bank](https://careers.db.com) | Financeiro | Plataforma Interna |
 | [Dexco](https://dexco.gupy.io) | Indústria | Gupy |
 | [DHL](https://careers.dhl.com) | Logística e Mobilidade | Site da Empresa |
-| [DIA](https://diabrasil.pandape.infojobs.com.br) | Varejo e Consumo | PandaPe |
+| [DIA](https://diabrasil.pandape.infojobs.com.br) | Varejo e Consumo | PandaPé |
 | [Diageo](https://diageo.wd3.myworkdayjobs.com/Diageo_Careers) | Serviços e Outros | Workday |
 | [Digibee](https://digibee.gupy.io) | Tecnologia | Gupy |
 | [Digital Innovation One](https://www.dio.me) | Educação | Site da Empresa |
@@ -567,7 +566,7 @@ MIT. Ver [LICENSE](./LICENSE).
 | [Ford](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs) | Indústria | Oracle Cloud |
 | [Forno de Minas](https://fornodeminas.gupy.io) | Agro e Alimentos | Gupy |
 | [Fortbras](https://fortbras.gupy.io) | Varejo e Consumo | Gupy |
-| [Fortinet](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs) | Tecnologia | OracleCloud |
+| [Fortinet](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs) | Tecnologia | Oracle Cloud |
 | [Fortlev](https://fortlev.gupy.io) | Indústria | Gupy |
 | [Foundever](https://foundever.gupy.io) | Serviços e Outros | Gupy |
 | [Four Seasons Hotels](https://fourseasons.wd3.myworkdayjobs.com/Search) | Serviços e Outros | Workday |
@@ -588,7 +587,7 @@ MIT. Ver [LICENSE](./LICENSE).
 | [Fundação Pedro Paes Mendonça](https://fppm.gupy.io) | Serviços e Outros | Gupy |
 | [Fundação São Paulo (FUNDASP)](https://fundasp.gupy.io) | Educação | Gupy |
 | [Furukawa](https://furukawa.gupy.io) | Indústria | Gupy |
-| [G4S Brasil](https://g4s.pandape.infojobs.com.br) | Serviços e Outros | PandaPe |
+| [G4S Brasil](https://g4s.pandape.infojobs.com.br) | Serviços e Outros | PandaPé |
 | [Gafisa](https://gafisa.gupy.io) | Serviços e Outros | Gupy |
 | [Galderma](https://galderma.wd3.myworkdayjobs.com/External) | Saúde | Workday |
 | [Gamers Club](https://gamersclub.gupy.io) | Mídia e Entretenimento | Gupy |
@@ -608,7 +607,7 @@ MIT. Ver [LICENSE](./LICENSE).
 | [Getnet](https://vagasgetnet.gupy.io) | Financeiro | Gupy |
 | [GFT Tecnologia](https://jobs.gft.com) | Serviços e Outros | SuccessFactors |
 | [Gi Group](https://gigroup.gupy.io) | Serviços e Outros | Gupy |
-| [Gigster](https://virtasant.teamtailor.com/jobs.json) | Tecnologia | Teamtailor |
+| [Gigster](https://virtasant.teamtailor.com/jobs.json) | Tecnologia | TeamTailor |
 | [Giraffas](https://giraffasadministradoradefranquiasa.pandape.infojobs.com.br) | Mídia e Entretenimento | PandaPé |
 | [GitHub](https://github.com/about/careers) | Tecnologia | Site da Empresa |
 | [GitLab](https://boards.greenhouse.io/gitlab) | Tecnologia | Greenhouse |
@@ -617,7 +616,7 @@ MIT. Ver [LICENSE](./LICENSE).
 | [Globo](https://globo.gupy.io) | Serviços e Outros | Gupy |
 | [Glória](https://gloria.teamtailor.com) | Serviços e Outros | TeamTailor |
 | [GLP](https://www.glp.com/careers) | Logística e Mobilidade | Site da Empresa |
-| [GM Financial](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs) | Serviços e Outros | OracleCloud |
+| [GM Financial](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs) | Serviços e Outros | Oracle Cloud |
 | [GOL Linhas Aéreas](https://golcarreiras.gupy.io) | Serviços e Outros | Gupy |
 | [Goldman Sachs](https://www.goldmansachs.com/worldwide/brazil/careers) | Financeiro | Site da Empresa |
 | [Goodyear](https://goodyear.wd1.myworkdayjobs.com/GoodyearCareers) | Indústria | Workday |
@@ -649,14 +648,14 @@ MIT. Ver [LICENSE](./LICENSE).
 | [Grupo DPSP](https://dpsp.gupy.io) | Saúde | Gupy |
 | [Grupo Estado](https://grupoestado.gupy.io) | Serviços e Outros | Gupy |
 | [Grupo GP](https://www.grupogp.com/trabalhe-conosco) | Serviços e Outros | Site da Empresa |
-| [Grupo GPS](https://gpssa.pandape.infojobs.com.br) | Serviços e Outros | PandaPe |
+| [Grupo GPS](https://gpssa.pandape.infojobs.com.br) | Serviços e Outros | PandaPé |
 | [Grupo Habib's](https://grupohabibs.pandape.infojobs.com.br) | Serviços e Outros | PandaPé |
 | [Grupo HTB](https://htb.gupy.io) | Construção e Imóveis | Gupy |
 | [Grupo JCPM](https://grupojcpm.gupy.io) | Mídia e Entretenimento | Gupy |
 | [Grupo Koch](https://grupokoch.jobs.recrut.ai) | Varejo e Consumo | Recrut.ai |
 | [Grupo L'Occitane](https://sejaloccitane.gupy.io) | Serviços e Outros | Gupy |
 | [Grupo Marilan](https://marilan.gupy.io) | Serviços e Outros | Gupy |
-| [Grupo Mateus](https://fa-exvn-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/pt-BR/sites/CX_1/jobs) | Serviços e Outros | OracleCloud |
+| [Grupo Mateus](https://fa-exvn-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/pt-BR/sites/CX_1/jobs) | Serviços e Outros | Oracle Cloud |
 | [Grupo Moura](https://grupomoura.gupy.io) | Serviços e Outros | Gupy |
 | [Grupo Nós](https://gruponos.gupy.io) | Serviços e Outros | Gupy |
 | [Grupo Orizonti](https://atracaodetalentos.totvs.app/grupoorizonti/extended) | Saúde | TOTVS Atrai |
@@ -708,10 +707,10 @@ MIT. Ver [LICENSE](./LICENSE).
 | [Hershey's](https://careers.thehersheycompany.com/search/?q=) | Agro e Alimentos | SuccessFactors |
 | [Hewlett Packard Enterprise](https://hewlettpackardenterprise.teamtailor.com) | Tecnologia | TeamTailor |
 | [Hidrovias do Brasil](https://hidrovias.gupy.io) | Serviços e Outros | Gupy |
-| [Hilton](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs) | Serviços e Outros | OracleCloud |
+| [Hilton](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs) | Serviços e Outros | Oracle Cloud |
 | [Hinode](https://grupohinode.gupy.io) | Serviços e Outros | Gupy |
 | [Honda](https://honda.gupy.io) | Indústria | Gupy |
-| [Honeywell](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs) | Indústria | OracleCloud |
+| [Honeywell](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs) | Indústria | Oracle Cloud |
 | [Hootsuite](https://boards.greenhouse.io/hootsuite) | Tecnologia | Greenhouse |
 | [Hopper](https://jobs.ashbyhq.com/hopper) | Serviços e Outros | Ashby |
 | [Hortifruti Natural da Terra](https://hortifrutinaturaldaterra.gupy.io) | Varejo e Consumo | Gupy |
@@ -722,7 +721,7 @@ MIT. Ver [LICENSE](./LICENSE).
 | [Hospital Madre Teresa](https://www.hospitalmadreteresa.org.br/trabalhe-conosco) | Saúde | Site da Empresa |
 | [Hospital Moinhos de Vento](https://hospitalmoinhos.gupy.io) | Saúde | Gupy |
 | [Hospital Oswaldo Cruz](https://hospitaloswaldocruz.gupy.io) | Saúde | Gupy |
-| [Hospital Pequeno Príncipe](https://hospitalpequenoprincipe.pandape.infojobs.com.br) | Saúde | PandaPe |
+| [Hospital Pequeno Príncipe](https://hospitalpequenoprincipe.pandape.infojobs.com.br) | Saúde | PandaPé |
 | [Hospital Santa Catarina Paulista](https://redesantacatarinahospitalsantacatarinapaulista.pandape.infojobs.com.br) | Saúde | PandaPé |
 | [Hospital São Camilo](https://www.hospitalsaocamilo.org.br/trabalhe-conosco) | Saúde | Site da Empresa |
 | [Hospital São Lucas](https://hospitalsaolucas.gupy.io) | Saúde | Gupy |
@@ -731,7 +730,7 @@ MIT. Ver [LICENSE](./LICENSE).
 | [HP Inc.](https://jobs.hp.com) | Tecnologia | Site da Empresa |
 | [HPE](https://hpe.gupy.io) | Tecnologia | Gupy |
 | [HSBC](https://www.hsbc.com/careers) | Financeiro | Site da Empresa |
-| [Huawei](https://huawei.teamtailor.com) | Tecnologia | Teamtailor |
+| [Huawei](https://huawei.teamtailor.com) | Tecnologia | TeamTailor |
 | [HubSpot](https://www.hubspot.com/careers) | Tecnologia | Site da Empresa |
 | [Huggy](https://huggy.gupy.io) | Tecnologia | Gupy |
 | [Hurb](https://hurb.gupy.io) | Serviços e Outros | Gupy |
@@ -779,7 +778,7 @@ MIT. Ver [LICENSE](./LICENSE).
 | [iPlace](https://iplace.gupy.io) | Serviços e Outros | Gupy |
 | [IPSEN](https://ipsen.teamtailor.com) | Saúde | TeamTailor |
 | [IQVIA](https://iqvia.wd1.myworkdayjobs.com/IQVIA) | Serviços e Outros | Workday |
-| [Iron Mountain](https://ironmountain.pandape.infojobs.com.br) | Serviços e Outros | PandaPe |
+| [Iron Mountain](https://ironmountain.pandape.infojobs.com.br) | Serviços e Outros | PandaPé |
 | [Isa CTEEP](https://isaenergiabrasil.gupy.io) | Serviços e Outros | Gupy |
 | [Isaac](https://boards.greenhouse.io/isaac) | Financeiro | Greenhouse |
 | [ISS](https://issworld.gupy.io) | Serviços e Outros | Gupy |
@@ -798,14 +797,14 @@ MIT. Ver [LICENSE](./LICENSE).
 | [JD.com](https://corporate.jd.com/careers) | Serviços e Outros | Site da Empresa |
 | [Jequiti](https://jequiti.gupy.io) | Serviços e Outros | Gupy |
 | [JHSF](https://jhsf.gupy.io) | Serviços e Outros | Gupy |
-| [JLL](https://jll.pandape.infojobs.com.br) | Serviços e Outros | PandaPe |
+| [JLL](https://jll.pandape.infojobs.com.br) | Serviços e Outros | PandaPé |
 | [John Deere](https://johndeere.eightfold.ai/careers) | Indústria | Eightfold |
 | [Johnson & Johnson](https://jj.wd5.myworkdayjobs.com/JJ) | Saúde | Workday |
 | [JPMorgan Chase](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs) | Financeiro | Oracle Cloud |
 | [JSL](https://jsl.gupy.io) | Serviços e Outros | Gupy |
 | [JusBrasil](https://boards.greenhouse.io/jusbrasil) | Tecnologia | Greenhouse |
 | [Justos](https://www.justos.com.br/carreiras) | Financeiro | Site da Empresa |
-| [Kalunga](https://kalunga.pandape.infojobs.com.br) | Serviços e Outros | PandaPe |
+| [Kalunga](https://kalunga.pandape.infojobs.com.br) | Serviços e Outros | PandaPé |
 | [Kamino](https://kamino.gupy.io) | Financeiro | Gupy |
 | [Kanastra](https://kanastra.inhire.app/vagas) | Financeiro | InHire |
 | [Kantar](https://careers.kantar.com/br/job-search) | Tecnologia | Plataforma Interna |
@@ -853,7 +852,7 @@ MIT. Ver [LICENSE](./LICENSE).
 | [Launchpad Technologies](https://job-boards.greenhouse.io/launchpadtechnologiesinc) | Tecnologia | Greenhouse |
 | [Lavoro](https://lavoro.gupy.io) | Agro e Alimentos | Gupy |
 | [Layer Up](https://layerup.gupy.io) | Serviços e Outros | Gupy |
-| [Lazard](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs) | Financeiro | OracleCloud |
+| [Lazard](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs) | Financeiro | Oracle Cloud |
 | [Le Biscuit Varejo](https://lebiscuit.gupy.io) | Varejo e Consumo | Gupy |
 | [LEGO](https://lego.wd103.myworkdayjobs.com/LEGO_External) | Tecnologia | Workday |
 | [Lenovo](https://jobs.lenovo.com) | Tecnologia | Site da Empresa |
@@ -884,7 +883,7 @@ MIT. Ver [LICENSE](./LICENSE).
 | [Logitech](https://logitech.wd5.myworkdayjobs.com/Logitech) | Tecnologia | Workday |
 | [Lojas Besni](https://besni.gupy.io) | Varejo e Consumo | Gupy |
 | [Lojas Colombo](https://lojascolombo.pandape.infojobs.com.br) | Varejo e Consumo | PandaPé |
-| [Lojas Quero-Quero](https://lojasqueroquero.pandape.infojobs.com.br) | Varejo e Consumo | PandaPe |
+| [Lojas Quero-Quero](https://lojasqueroquero.pandape.infojobs.com.br) | Varejo e Consumo | PandaPé |
 | [Lojas REDE](https://lojasrede.pandape.infojobs.com.br) | Varejo e Consumo | PandaPé |
 | [Lojas Renner S.A.](https://encantech.gupy.io) | Varejo e Consumo | Gupy |
 | [Lojas Torra](https://lojastorra.gupy.io) | Varejo e Consumo | Gupy |
@@ -900,7 +899,7 @@ MIT. Ver [LICENSE](./LICENSE).
 | [M. Dias Branco](https://mdiasbranco.gupy.io) | Serviços e Outros | Gupy |
 | [Mackenzie](https://mackenzie.br/trabalhe-conosco) | Educação | Site da Empresa |
 | [Macquarie](https://www.macquarie.com/careers) | Financeiro | Site da Empresa |
-| [Maersk](https://maersk.teamtailor.com) | Logística e Mobilidade | Teamtailor |
+| [Maersk](https://maersk.teamtailor.com) | Logística e Mobilidade | TeamTailor |
 | [MAG Seguros](https://oportunidadesmagseguros.gupy.io) | Financeiro | Gupy |
 | [Magalu](https://magazineluiza.inhire.app) | Serviços e Outros | InHire |
 | [Mahindra Brasil](https://mahindra.gupy.io) | Indústria | Gupy |
@@ -913,7 +912,7 @@ MIT. Ver [LICENSE](./LICENSE).
 | [Marelli](https://jobs.marelli.com/search/?q=) | Indústria | SuccessFactors |
 | [Maria Filó Moda Br](https://mariafilo.gupy.io) | Varejo e Consumo | Gupy |
 | [Marisol](https://marisol.gupy.io) | Serviços e Outros | Gupy |
-| [Marriott International](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs) | Serviços e Outros | OracleCloud |
+| [Marriott International](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs) | Serviços e Outros | Oracle Cloud |
 | [Mars](https://careers.mars.com) | Agro e Alimentos | Site da Empresa |
 | [Marsh](https://careers.marsh.com/br/pt) | Financeiro | Plataforma Interna |
 | [Mart Minas](https://martminasedom.jobs.recrut.ai/#openings) | Serviços e Outros | Recrut.ai |
@@ -960,7 +959,7 @@ MIT. Ver [LICENSE](./LICENSE).
 | [MJV](https://mjv.inhire.app/vagas) | Serviços e Outros | InHire |
 | [MOB](https://mob.teamtailor.com/jobs.json) | Serviços e Outros | TeamTailor |
 | [Mobit Tecnologia](https://mobit.gupy.io) | Serviços e Outros | Gupy |
-| [Mobly](https://mobly.pandape.com.br) | Serviços e Outros | PandaPe |
+| [Mobly](https://mobly.pandape.com.br) | Serviços e Outros | PandaPé |
 | [Mococa](https://burh.com.br/carreiras/mococa) | Agro e Alimentos | Burh |
 | [monday.com](https://monday.com/careers) | Tecnologia | Site da Empresa |
 | [Mondelez Brasil](https://mondelez.gupy.io) | Serviços e Outros | Gupy |
@@ -1047,7 +1046,7 @@ MIT. Ver [LICENSE](./LICENSE).
 | [Omie](https://carreirasomie.gupy.io) | Tecnologia | Gupy |
 | [Omint](https://omint.gupy.io) | Saúde | Gupy |
 | [Omni](https://vemseromni.gupy.io) | Financeiro | Gupy |
-| [ONR – Registro de Imóveis Eletrônico](https://jobs.quickin.io/registradores/jobs) | Serviços e Outros | Quickin |
+| [ONR - Registro de Imóveis Eletrônico](https://jobs.quickin.io/registradores/jobs) | Serviços e Outros | Quickin |
 | [Open English](https://www.openenglish.com/careers) | Educação | Site da Empresa |
 | [OpenText](https://careers.opentext.com) | Tecnologia | GenericSitemap |
 | [Opportunity](https://opportunity.gupy.io) | Financeiro | Gupy |
@@ -1188,7 +1187,7 @@ MIT. Ver [LICENSE](./LICENSE).
 | [Ryanair](https://jobs.ryanair.com/search/?q=) | Serviços e Outros | SuccessFactors |
 | [Sabará Hospital Infantil](https://sabarahospitalinfantil.gupy.io) | Saúde | Gupy |
 | [Sabesp](https://vemprasabesp.gupy.io) | Serviços e Outros | Gupy |
-| [Sacyr](https://sacyr.teamtailor.com) | Construção e Imóveis | Teamtailor |
+| [Sacyr](https://sacyr.teamtailor.com) | Construção e Imóveis | TeamTailor |
 | [Safra](https://venhasersafra.gupy.io) | Financeiro | Gupy |
 | [SailPoint](https://sailpoint.wd1.myworkdayjobs.com/sailpoint/job/remote-brazil/customer-success-manager_r012948-1) | Tecnologia | Workday |
 | [Saint-Gobain](https://saintgobain.gupy.io) | Indústria | Gupy |
@@ -1215,7 +1214,7 @@ MIT. Ver [LICENSE](./LICENSE).
 | [Scania Latin America](https://scania.gupy.io) | Serviços e Outros | Gupy |
 | [Schaeffler](https://jobs.schaeffler.com/search/?q=) | Indústria | SuccessFactors |
 | [Schneider Electric Brasil](https://careers.se.com) | Indústria | Site da Empresa |
-| [Schroders](https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs) | Financeiro | OracleCloud |
+| [Schroders](https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs) | Financeiro | Oracle Cloud |
 | [Sebrae](https://sebrae.com.br) | Serviços e Outros | Manual |
 | [Sem Parar](https://semparar.gupy.io) | Tecnologia | Gupy |
 | [Semantix](https://semantix.inhire.app/vagas) | Tecnologia | InHire |
@@ -1230,7 +1229,7 @@ MIT. Ver [LICENSE](./LICENSE).
 | [SGS](https://careers.smartrecruiters.com/sgs) | Serviços e Outros | SmartRecruiters |
 | [Shape Digital](https://shapedigital.inhire.app/vagas) | Tecnologia | InHire |
 | [Shein](https://boards.greenhouse.io/shein) | Varejo e Consumo | Greenhouse |
-| [Shopee](https://shopee.pandape.infojobs.com.br) | Serviços e Outros | PandaPe |
+| [Shopee](https://shopee.pandape.infojobs.com.br) | Serviços e Outros | PandaPé |
 | [Shopify](https://www.shopify.com/careers) | Tecnologia | Site da Empresa |
 | [Shoulder](https://shoulder.gupy.io) | Serviços e Outros | Gupy |
 | [Sicoob](https://sicoob.gupy.io) | Financeiro | Gupy |
@@ -1291,7 +1290,7 @@ MIT. Ver [LICENSE](./LICENSE).
 | [Sumitomo Chemical](https://www.sumitomo-chem.co.jp/careers) | Agro e Alimentos | Site da Empresa |
 | [Super Nosso](https://supernosso.recrut.ai) | Serviços e Outros | Recrut.ai |
 | [Supermercados Guanabara](https://supermercadosguanabara.gupy.io) | Agro e Alimentos | Gupy |
-| [Supermercados Imperatriz](https://supermercadosimperatriz.pandape.infojobs.com.br) | Varejo e Consumo | PandaPe |
+| [Supermercados Imperatriz](https://supermercadosimperatriz.pandape.infojobs.com.br) | Varejo e Consumo | PandaPé |
 | [Supportiv](https://supportiv.bamboohr.com/careers) | Saúde | BambooHR |
 | [SURA](https://trabajaconnosotros.sura.com/viewalljobs/?locale=pt_BR) | Financeiro | Plataforma Interna |
 | [Suzano](https://suzano.gupy.io) | Indústria | Gupy |
@@ -1309,7 +1308,7 @@ MIT. Ver [LICENSE](./LICENSE).
 | [Tapps Games](https://tappsgames.gupy.io) | Mídia e Entretenimento | Gupy |
 | [Tata Consultancy Services (TCS)](https://www.tcs.com/careers) | Tecnologia | Site da Empresa |
 | [Tauá Resorts](https://tauaresorts.com.br/trabalhe-conosco) | Mídia e Entretenimento | Site da Empresa |
-| [Team Liquid](https://teamliquid.teamtailor.com) | Serviços e Outros | Teamtailor |
+| [Team Liquid](https://teamliquid.teamtailor.com) | Serviços e Outros | TeamTailor |
 | [TecBan](https://tecban.gupy.io) | Financeiro | Gupy |
 | [Tecnisa](https://tecnisa.gupy.io) | Serviços e Outros | Gupy |
 | [Tegma](https://tegma.gupy.io) | Serviços e Outros | Gupy |
@@ -1335,10 +1334,10 @@ MIT. Ver [LICENSE](./LICENSE).
 | [Tigre](https://tigre.gupy.io) | Serviços e Outros | Gupy |
 | [Timenow](https://time-now.gupy.io) | Construção e Imóveis | Gupy |
 | [Tirolez](https://tirolez.gupy.io) | Agro e Alimentos | Gupy |
-| [TK Elevator](https://tkelevator.pandape.infojobs.com.br) | Indústria | PandaPe |
+| [TK Elevator](https://tkelevator.pandape.infojobs.com.br) | Indústria | PandaPé |
 | [Tok&Stok](https://tokstok.pandape.infojobs.com.br) | Serviços e Outros | PandaPé |
 | [Tokio Marine](https://tokiomarine.gupy.io) | Financeiro | Gupy |
-| [Tora](https://grupotora.pandape.infojobs.com.br) | Logística e Mobilidade | PandaPe |
+| [Tora](https://grupotora.pandape.infojobs.com.br) | Logística e Mobilidade | PandaPé |
 | [Toro Investimentos](https://toro.gupy.io) | Financeiro | Gupy |
 | [Total Express](https://totalexpress.gupy.io) | Serviços e Outros | Gupy |
 | [TotalEnergies](https://jobs.totalenergies.com) | Serviços e Outros | Site da Empresa |
@@ -1357,7 +1356,7 @@ MIT. Ver [LICENSE](./LICENSE).
 | [TruckPad](https://truckpad.gupy.io) | Serviços e Outros | Gupy |
 | [Trustly](https://jobs.ashbyhq.com/trustly) | Financeiro | Ashby |
 | [Trybe](https://www.betrybe.com) | Tecnologia | Site da Empresa |
-| [TTEC](https://ttec.pandape.infojobs.com.br) | Serviços e Outros | PandaPe |
+| [TTEC](https://ttec.pandape.infojobs.com.br) | Serviços e Outros | PandaPé |
 | [Tupy](https://tupy.gupy.io) | Indústria | Gupy |
 | [Turner & Townsend](https://careers.smartrecruiters.com/turnertownsend) | Construção e Imóveis | SmartRecruiters |
 | [TÜV Rheinland](https://www.tuv.com/brasil/br/trabalhe-conosco) | Serviços e Outros | Site da Empresa |
