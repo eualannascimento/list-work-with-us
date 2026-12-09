@@ -1,7 +1,4 @@
 import requests
-import urllib3
-
-urllib3.disable_warnings()
 
 def test_ats(company_name):
     clean_name = ''.join(c for c in company_name.lower() if c.isalnum() or c == ' ').strip().replace(' ', '')
@@ -26,7 +23,7 @@ def test_ats(company_name):
     
     for url in candidates:
         try:
-            r = session.get(url, timeout=3, allow_redirects=True, verify=False)
+            r = session.get(url, timeout=3, allow_redirects=True, verify=True)
             if 200 <= r.status_code < 400:
                 if "portal.gupy.io" not in r.url and "notfound" not in r.url.lower():
                     return r.url

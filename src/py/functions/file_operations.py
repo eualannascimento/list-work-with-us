@@ -10,7 +10,7 @@ def read_and_filter_csv(file_path):
     """Lê o arquivo CSV e retorna uma lista com os dados, limpando as URLs."""
     data = read_csv(file_path)
     for row in data:
-        row["URL"] = clean_url(row["URL"])
+        row["URL"] = clean_url(row.get("URL") or "")
     logger.info("Lidos %d registros de %s (com URLs limpas)", len(data), file_path)
     return data
 

@@ -125,10 +125,12 @@ def _generic_has_jobs(html: str) -> bool:
     if not html:
         return False
     hits = len(JOB_KEYWORDS.findall(html))
-    return hits >= 2 or (
-        hits >= 1
-        and re.search(r"apply|candidat|inscri|search|requisition|opening", html, re.I)
+    has_action = re.search(
+        r"apply|candidat|inscri|search|requisition|opening",
+        html,
+        re.I,
     )
+    return hits >= 2 or (hits >= 1 and has_action is not None)
 
 
 def verify_portal_has_jobs(url: str, session=None) -> bool:

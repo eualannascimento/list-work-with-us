@@ -63,6 +63,12 @@ class TestReadAndFilterCsv:
         data = read_and_filter_csv(tmp_csv)
         assert len(data) == 3
 
+    def test_missing_url_column_becomes_empty(self, tmp_path):
+        file_path = tmp_path / "sem_url.csv"
+        file_path.write_text("Nome da Empresa\nAcme\n", encoding="utf-8")
+        data = read_and_filter_csv(str(file_path))
+        assert data[0]["URL"] == ""
+
 
 class TestSaveSortedCsv:
     def test_saves_data(self, tmp_path):

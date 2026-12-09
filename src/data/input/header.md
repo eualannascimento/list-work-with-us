@@ -13,20 +13,19 @@ Este repositório contém uma lista com:
 <br><br>  
 ## 🔧 Processo
 O processo de atualização do README.md para acesso rápido é automatizado por meio do GitHub Actions.  
-- O fluxo de trabalho `verify-and-update-list.yml` roda em push na branch `main` e semanalmente.  
-- Ele executa `main.py`, que lê `src/data/input/list.csv` e `src/data/input/header.md`, verifica URLs em paralelo, ordena por nome e gera o `README.md`.
+- O fluxo `verify-and-update-list.yml` roda em pull request, em push na branch `main`, por disparo manual e semanalmente.
+- No pull request o CI executa `pytest`. Depois do merge, o mesmo fluxo roda `main.py`: lê `src/data/input/list.csv` e `src/data/input/header.md`, verifica as URLs, ordena por nome e gera o `README.md`.
 <br><br>
 ## 🤝 Como contribuir
-1. Faça um fork do repositório do projeto;
-2. Edite `src/data/input/new_items.csv` (ou `src/data/input/list.csv`) com suas contribuições;
-3. Abra um PR - o CI valida os links e atualiza o README.
-4. Faça o commit e o push para o seu repositório forkado.
-5. Abra um pull request (PR) para o repositório original do projeto, especificando que deseja adicionar ou editar empresas.
-6. Aguarde a revisão do PR (possíveis solicitações de alteração) e a eventual aprovação e merge.
+1. Faça um fork do repositório.
+2. Edite `src/data/input/new_items.csv` ou `src/data/input/list.csv`.
+3. Faça o commit e o push no fork.
+4. Abra um pull request. O CI roda os testes. A checagem dos links e a atualização do README ocorrem depois do merge.
+5. Aguarde a revisão e o merge.
 <br><br>
 ## 🏢 Acesso rápido
-Para obter todas as informações disponíveis, baixe `src/data/input/list.csv`.  
-Essa tabela contém somente o nome da empresa com link para o site, visando facilitar o uso via mobile.
+Para obter data de entrada e status da URL, baixe `src/data/input/list.csv`.  
+A tabela abaixo mostra o nome com link, o segmento e a plataforma.
 <br><br>
 ## 📝 Licença
 MIT. Ver [LICENSE](./LICENSE).

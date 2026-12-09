@@ -13,17 +13,16 @@ import os
 import sys
 import unicodedata
 from datetime import date
+from urllib.parse import urlparse
 
 import requests
-import urllib3
-
-urllib3.disable_warnings()
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from scripts.segment_macro_map import to_macro
-from src.py.functions.df_operations import clean_url
+from src.py.functions.df_operations import attach_public_url_guard, clean_url, validate_url
+from src.py.functions.platform_names import canonical_platform
 
 LIST_PATH = os.path.join(ROOT, "src/data/input/list.csv")
 FIELDNAMES = [
@@ -93,8 +92,9 @@ def detect_platform(url: str) -> str:
         return "Lever"
     if "inhire" in u:
         return "InHire"
-    if "solides.jobs" in u:
-        return "SOLIDES"
+    host = (urlparse(url).hostname or "").lower()
+    if host.endswith((".solides.com.br", ".solides.jobs")) or host in {"solides.com.br", "solides.jobs"}:
+        return "Sólides"
     if "kenoby" in u:
         return "Kenoby"
     if "recruitee" in u:
@@ -105,7 +105,11 @@ def detect_platform(url: str) -> str:
         return "BambooHR"
     if "teamtailor" in u:
         return "TeamTailor"
-    if "pandape" in u or "infojobs" in u:
+    if "oraclecloud" in u:
+        return "Oracle Cloud"
+    if "pandape" in u:
+        return "PandaPé"
+    if "infojobs" in u:
         return "InfoJobs"
     return "Site da Empresa"
 
@@ -119,7 +123,7 @@ GENERIC_BLOCK = (
 
 def try_url(session, url: str) -> str | None:
     try:
-        r = session.get(url, timeout=6, allow_redirects=True, verify=False)
+        r = session.get(url, timeout=6, allow_redirects=True, verify=True)
     except Exception:
         return None
     if not (200 <= r.status_code < 400):
@@ -141,7 +145,10 @@ def try_url(session, url: str) -> str | None:
         return None
     if ".gupy.io" in src and ".gupy.io" not in final:
         return None
-    return clean_url(r.url)
+    final_url = clean_url(r.url)
+    if not validate_url(final_url):
+        return None
+    return final_url
 
 
 def find_url_for(name: str, session) -> str | None:
@@ -1779,6 +1786,16 @@ COMPANIES: list[tuple[str, str]] = [
 ]
 
 
+def parse_workers(raw, default=20):
+    try:
+        value = int(raw)
+    except (TypeError, ValueError):
+        return default
+    if value < 1:
+        return default
+    return value
+
+
 def main():
     if not os.path.exists(LIST_PATH):
         print(f"Arquivo não encontrado: {LIST_PATH}")
@@ -1811,22 +1828,24 @@ def main():
 
     print(f"Total candidatos a verificar: {len(batch)}")
 
-    session = requests.Session()
-    session.headers.update(HEADERS)
-
     today = date.today().strftime("%Y-%m-%d")
     added = 0
     results: list[tuple[str, str, str]] = []  # (name, seg, url)
 
     def work(item):
         name, seg = item
+        session = requests.Session()
+        session.headers.update(HEADERS)
+        attach_public_url_guard(session)
         try:
             url = find_url_for(name, session)
         except Exception:
             url = None
+        finally:
+            session.close()
         return (name, seg, url)
 
-    workers = int(os.environ.get("WORKERS", "20"))
+    workers = parse_workers(os.environ.get("WORKERS"))
     with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as ex:
         futures = {ex.submit(work, item): item for item in batch}
         done = 0
@@ -1849,7 +1868,7 @@ def main():
                 print(f"  progresso {done}/{len(batch)} (+{len(results)})")
 
     for name, seg, url in results:
-        platform = detect_platform(url)
+        platform = canonical_platform(detect_platform(url))
         rows.append(
             {
                 "Status da URL": "1",

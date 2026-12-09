@@ -16,7 +16,7 @@ Determina se a URL de uma empresa ainda está acessível (verificação de statu
 * **Regra 02:** Códigos 403, 406, 408 e 429 são tratados como sucesso: são respostas típicas de proteção anti-bot (WAF/Cloudflare) e não indicam que a página não existe (`website_verification.py:_check_status`).
 * **Limite 01:** `SSLError` e `Timeout` também são tratados como sucesso, sob a mesma suposição de bloqueio anti-bot em vez de site fora do ar (`website_verification.py:verify_website_status`). Risco: um site genuinamente fora do ar por erro de certificado ou indisponibilidade real é classificado como ativo.
 * **Regra 03:** Até 2 tentativas por URL, com espera crescente entre tentativas (`RETRY_DELAY * attempt`) (`website_verification.py:verify_website_status`).
-* **Regra 04:** Verificação roda concorrente com até 15 workers, reaproveitando uma única sessão HTTP com Keep-Alive para todas as threads (`website_verification.py:verify_websites_concurrent`, `create_shared_session`).
+* **Regra 04:** Verificação roda concorrente com até 15 workers. Cada worker tem a própria sessão HTTP com keep-alive. A sessão não é compartilhada entre threads e é fechada ao fim (`website_verification.py:verify_websites_concurrent`, `create_shared_session`). URL rejeitada por `validate_url` não gera requisição.
 * **Falha 01:** Item com falha final de verificação recebe `Status da URL: "0"` e campo temporário `_error` com a mensagem de diagnóstico, consumido pelo relatório de falhas do domínio [[baseline-pipeline-principal]].
 
 ### Verificação forte de portal (`portal_verification.py`)
@@ -37,7 +37,7 @@ Determina se a URL de uma empresa ainda está acessível (verificação de statu
 * [x] CA02: Dada uma URL que gera `Timeout` em todas as tentativas, quando verificada, então é classificada como sucesso.
 * [x] CA03: Dada uma URL Gupy cujo `__NEXT_DATA__` não contém vagas e que redireciona para `carreiras.gupy.io` sem slug, quando verificada por `verify_portal_has_jobs`, então retorna `False`.
 * [x] CA04: Dada uma URL Greenhouse sem palavras-chave de vaga no HTML mas com `HEAD` retornando 200, quando verificada, então retorna `True`.
-* [ ] CA05: Dada uma URL de plataforma genérica com só 1 ocorrência de palavra-chave e nenhum termo de ação, quando verificada, então retorna `False`. (Comportamento implementado, sem teste dedicado localizado.)
+* [x] CA05: Dada uma página com só 1 ocorrência de palavra-chave e nenhum termo de ação, quando `_generic_has_jobs` roda, então retorna `False`.
 
 ## 6. Fora de Escopo
 * Descoberta de URLs candidatas (busca, heurísticas de slug): ver domínio [[baseline-descoberta-expansao]].

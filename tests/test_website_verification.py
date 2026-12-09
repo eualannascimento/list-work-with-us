@@ -213,6 +213,81 @@ class TestVerifyWebsitesConcurrent:
         assert failed == []
         mock_verify.assert_not_called()
 
+    @patch("src.py.functions.website_verification.verify_website_status")
+    @patch("src.py.functions.website_verification.create_shared_session")
+    def test_cada_worker_tem_sessao_propria(self, mock_create, mock_verify):
+        sessions = []
+
+        def factory():
+            session = MagicMock()
+            sessions.append(session)
+            return session
+
+        import threading
+        import time
+
+        active = []
+        seen = []
+        shared = []
+        lock = threading.Lock()
+
+        def verify(session, url, timeout=10):
+            with lock:
+                seen.append(session)
+                active.append(session)
+                if len(active) != len(set(active)):
+                    shared.append(session)
+            try:
+                time.sleep(0.05)
+                return {"status": "1", "status_code": 200, "error": None}
+            finally:
+                with lock:
+                    active.remove(session)
+
+        mock_create.side_effect = factory
+        mock_verify.side_effect = verify
+        items = [
+            {"Nome da Empresa": str(index), "URL": f"https://ex{index}.example.com"}
+            for index in range(4)
+        ]
+        verify_websites_concurrent(items, max_workers=2)
+        assert len(sessions) == 2
+        assert shared == []
+        assert set(seen) == set(sessions)
+        for session in sessions:
+            session.close.assert_called_once()
+
+    def test_limpa_cookies_antes_da_requisicao(self):
+        session = MagicMock()
+        session.head.return_value = MagicMock(status_code=200)
+        verify_website_status(session, "https://example.com", retries=1)
+        session.cookies.clear.assert_called()
+
+
+class TestUrlRejeitada:
+    def test_loopback_nao_gera_requisicao(self):
+        session = MagicMock()
+        result = verify_website_status(session, "http://127.0.0.1", retries=1)
+        assert result["status"] == "0"
+        assert result["error"] == "URL rejeitada"
+        session.head.assert_not_called()
+
+    def test_redirect_privado_e_bloqueado(self):
+        from src.py.functions.website_verification import create_shared_session
+
+        session = create_shared_session()
+        try:
+            response = MagicMock()
+            response.is_redirect = True
+            response.is_permanent_redirect = False
+            response.url = "https://example.com/start"
+            response.headers = {"Location": "http://169.254.169.254/latest/meta-data"}
+            hook = session.hooks["response"][-1]
+            with pytest.raises(requests.exceptions.InvalidURL):
+                hook(response)
+        finally:
+            session.close()
+
 
 class TestServidorVivoQueRecusaOMetodo:
     """405 e laço de redirecionamento não são portal encerrado.
