@@ -18,7 +18,7 @@ def load_scoring_config():
 
 def normalize_name(name: str) -> str:
     n = unidecode((name or "").lower())
-    n = re.sub(r"\s*(s/?a|ltda|sa|holding|grupo|brasil)\s*", " ", n)
+    n = re.sub(r"\b(?:s/?a|ltda|holding|grupo|brasil)\b", " ", n)
     n = re.sub(r"[^a-z0-9]+", "", n)
     return n.strip()
 

@@ -1,9 +1,15 @@
 import csv
-import requests
-import urllib3
+import os
+import sys
 import concurrent.futures
 
-urllib3.disable_warnings()
+import requests
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if ROOT not in sys.path:
+    sys.path.insert(0, ROOT)
+
+from src.py.functions.df_operations import attach_public_url_guard
 
 def is_valid_ats(company_name):
     # Prepare permutations
@@ -25,10 +31,11 @@ def is_valid_ats(company_name):
         
     session = requests.Session()
     session.headers.update({"User-Agent": "Mozilla/5.0"})
+    attach_public_url_guard(session)
     
     for url in candidates:
         try:
-            r = session.get(url, timeout=4, allow_redirects=True, verify=False)
+            r = session.get(url, timeout=4, allow_redirects=True, verify=True)
             if 200 <= r.status_code < 400:
                 final = r.url.lower().rstrip('/')
                 

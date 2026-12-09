@@ -1,11 +1,13 @@
 import logging
+import queue
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 import requests
 from requests.adapters import HTTPAdapter
 from requests.exceptions import RequestException, SSLError, Timeout, TooManyRedirects
-from urllib3.util.retry import Retry
+
+from src.py.functions.df_operations import attach_public_url_guard, validate_url
 
 logger = logging.getLogger(__name__)
 
@@ -41,7 +43,7 @@ def create_shared_session():
     session.mount("http://", adapter)
     session.mount("https://", adapter)
     session.headers.update(HEADERS)
-    return session
+    return attach_public_url_guard(session)
 
 def _check_status(status_code, url: str = ""):
     # 403/406/408/429 são respostas típicas de proteção anti-bot (WAF/Cloudflare)
@@ -66,15 +68,22 @@ def verify_website_status(session, url=None, timeout=DEFAULT_TIMEOUT, retries=MA
     """
     if url is None:
         url = session
-        session = create_shared_session()
+        session = None
         own_session = True
     else:
         own_session = False
 
     last_error = None
 
-    if not url.startswith("http"):
-        url = "https://" + url
+    if "://" not in str(url):
+        url = "https://" + str(url)
+
+    if not validate_url(url):
+        return {"status": "0", "status_code": None, "error": "URL rejeitada"}
+
+    if session is None:
+        session = create_shared_session()
+    session.cookies.clear()
 
     for attempt in range(1, retries + 1):
         try:
@@ -104,7 +113,7 @@ def verify_website_status(session, url=None, timeout=DEFAULT_TIMEOUT, retries=MA
                             if own_session:
                                 session.close()
                             return out
-                    except:
+                    except RequestException:
                         pass
                 # Muitos sites (SPAs / WAF) respondem 404 a HEAD mas 200 a GET.
                 # Por isso, deixamos o fluxo cair no fallback de GET abaixo.
@@ -157,38 +166,54 @@ def verify_website_status(session, url=None, timeout=DEFAULT_TIMEOUT, retries=MA
 
 
 def verify_websites_concurrent(items, timeout=DEFAULT_TIMEOUT, max_workers=MAX_WORKERS):
-    """Verifica URLs em paralelo reutilizando conexões."""
+    """Verifica URLs em paralelo. Cada worker usa a própria sessão."""
     failed_items = []
     total = len(items)
+    if total == 0:
+        return failed_items
 
-    logger.info("Iniciando verificação robusta de %d URLs (Keep-Alive)...", total)
-    
-    # Criar uma unica sessao compartilhada por todas as threads para conexoes persistentes
-    global_session = create_shared_session()
+    logger.info("Iniciando verificação de %d URLs (Keep-Alive)...", total)
 
-    with ThreadPoolExecutor(max_workers=max_workers) as executor:
-        futures = {executor.submit(verify_website_status, global_session, item["URL"], timeout): item for item in items}
-        
-        done_count = 0
-        for future in as_completed(futures):
-            item = futures[future]
-            done_count += 1
-            
-            try:
-                result = future.result()
-            except Exception as e:
-                result = {"status": "0", "status_code": None, "error": f"Exception no worker: {str(e)}"}
-            
-            item["Status da URL"] = result["status"]
-            
-            if result["status"] == "0":
-                item["_error"] = result.get("error", "Erro não especificado")
-                failed_items.append(item)
-                logger.debug("Falha em %s: %s", item["Nome da Empresa"], item["_error"])
-            else:
-                item.pop("_error", None)
+    # requests.Session não é segura entre threads. Uma sessão por worker
+    # mantém o keep-alive sem misturar respostas.
+    sessions = queue.Queue()
+    for _ in range(max_workers):
+        sessions.put(create_shared_session())
 
-            if done_count % 50 == 0 or done_count == total:
-                 logger.info("Progresso: %d/%d verificados...", done_count, total)
+    def _check(item):
+        session = sessions.get()
+        try:
+            return verify_website_status(session, item["URL"], timeout)
+        finally:
+            sessions.put(session)
+
+    try:
+        with ThreadPoolExecutor(max_workers=max_workers) as executor:
+            futures = {executor.submit(_check, item): item for item in items}
+
+            done_count = 0
+            for future in as_completed(futures):
+                item = futures[future]
+                done_count += 1
+
+                try:
+                    result = future.result()
+                except Exception as e:
+                    result = {"status": "0", "status_code": None, "error": f"Exception no worker: {str(e)}"}
+
+                item["Status da URL"] = result["status"]
+
+                if result["status"] == "0":
+                    item["_error"] = result.get("error", "Erro não especificado")
+                    failed_items.append(item)
+                    logger.debug("Falha em %s: %s", item["Nome da Empresa"], item["_error"])
+                else:
+                    item.pop("_error", None)
+
+                if done_count % 50 == 0 or done_count == total:
+                    logger.info("Progresso: %d/%d verificados...", done_count, total)
+    finally:
+        while not sessions.empty():
+            sessions.get().close()
 
     return failed_items

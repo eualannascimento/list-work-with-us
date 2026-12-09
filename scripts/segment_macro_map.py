@@ -159,3 +159,13 @@ def to_macro(segment: str, company_name: str = "") -> str:
         return macro
     guessed = macro_from_name(company_name)
     return guessed or "Serviços e Outros"
+
+
+def canonical_segment(segment: str, company_name: str = "") -> str | None:
+    """Devolve uma macro conhecida, ou None quando o segmento não é reconhecido."""
+    text = (segment or "").strip()
+    if text in MACRO_SEGMENTS:
+        return text
+    if text in EXACT_MAP:
+        return to_macro(text, company_name)
+    return None

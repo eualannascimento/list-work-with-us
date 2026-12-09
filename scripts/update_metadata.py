@@ -25,7 +25,7 @@ def get_gupy_date(url):
                 date_str = data.get('pageProps', {}).get('job', {}).get('publishedAt')
                 if date_str:
                     return date_str[:10] # YYYY-MM-DD
-    except:
+    except Exception:
         pass
     return None
 
@@ -45,7 +45,7 @@ def get_vagas_date(url):
             # Reformat to YYYY-MM-DD for consistency
             d, m, y = dates[0].split('/')
             return f"{y}-{m}-{d}"
-    except:
+    except Exception:
         pass
     return None
 

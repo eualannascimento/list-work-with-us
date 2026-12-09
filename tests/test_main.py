@@ -50,6 +50,65 @@ class TestProcessNewItems:
         assert len(new_item) == 1
         assert new_item[0]["Status da URL"] == "0"
 
+    def test_rejects_unsafe_url(self, tmp_path, tmp_csv):
+        path = tmp_path / "new.csv"
+        path.write_text(
+            "Nome da Empresa,Segmento da Empresa,Plataforma,URL\n"
+            "Interna,Tecnologia,Gupy,http://127.0.0.1/admin\n"
+            "Publica,Tecnologia,Gupy,https://publica.example.com\n",
+            encoding="utf-8",
+        )
+        added, _duplicates = process_new_items(str(path), tmp_csv)
+        assert added == 1
+        with open(tmp_csv, encoding="utf-8") as handle:
+            text = handle.read()
+        assert "127.0.0.1" not in text
+        assert "publica.example.com" in text
+
+    def test_skips_incomplete_and_maps_known_segment(self, tmp_path, tmp_csv):
+        path = tmp_path / "new.csv"
+        path.write_text(
+            "Nome da Empresa,Segmento da Empresa,Plataforma,URL\n"
+            ",Tecnologia,Gupy,https://incompleta.example.com\n"
+            "Completa,Fintech,Gupy,https://completa.example.com\n",
+            encoding="utf-8",
+        )
+        added, _duplicates = process_new_items(str(path), tmp_csv)
+        assert added == 1
+        with open(tmp_csv, encoding="utf-8") as handle:
+            rows = list(csv.DictReader(handle))
+        found = [row for row in rows if row["Nome da Empresa"] == "Completa"]
+        assert found[0]["Segmento da Empresa"] == "Financeiro"
+
+    def test_canonicalizes_platform_alias(self, tmp_path, tmp_csv):
+        path = tmp_path / "new.csv"
+        path.write_text(
+            "Nome da Empresa,Segmento da Empresa,Plataforma,URL\n"
+            "Alias,Tecnologia,PandaPe,https://alias.example.com\n",
+            encoding="utf-8",
+        )
+        process_new_items(str(path), tmp_csv)
+        with open(tmp_csv, encoding="utf-8") as handle:
+            rows = list(csv.DictReader(handle))
+        found = [row for row in rows if row["Nome da Empresa"] == "Alias"][0]
+        assert found["Plataforma"] == "PandaPé"
+
+    def test_save_canonicalizes_platform(self, tmp_path, tmp_header_md):
+        values = [{
+            "Status da URL": "1",
+            "Data de Entrada": "2026-01-01",
+            "Nome da Empresa": "A",
+            "Segmento da Empresa": "Tecnologia",
+            "Plataforma": "Teamtailor",
+            "URL": "https://a.example.com",
+        }]
+        csv_path = tmp_path / "list.csv"
+        readme = tmp_path / "README.md"
+        save_results(values, str(csv_path), tmp_header_md, str(readme))
+        text = csv_path.read_text(encoding="utf-8")
+        assert "TeamTailor" in text
+        assert "Teamtailor" not in text
+
 
 class TestSortAndDeduplicate:
     def test_sorts_alphabetically(self):

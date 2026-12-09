@@ -1,6 +1,7 @@
 from unittest.mock import MagicMock, patch
 
 from src.py.functions.portal_verification import (
+    _generic_has_jobs,
     _gupy_has_jobs,
     _gupy_is_generic_portal,
     verify_portal_has_jobs,
@@ -34,3 +35,17 @@ class TestGupyGenericPortal:
         )
         session = MagicMock()
         assert verify_portal_has_jobs("https://empresa.gupy.io/", session) is True
+
+
+class TestGenericHasJobs:
+    def test_uma_palavra_sem_acao_nao_confirma(self):
+        assert _generic_has_jobs("<html>vaga</html>") is False
+
+    def test_uma_palavra_com_acao_confirma(self):
+        assert _generic_has_jobs("<html>vaga apply</html>") is True
+
+    def test_duas_palavras_confirmam(self):
+        assert _generic_has_jobs("<html>vagas e oportunidades</html>") is True
+
+    def test_vazio_nao_confirma(self):
+        assert _generic_has_jobs("") is False

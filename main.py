@@ -5,9 +5,11 @@ from datetime import date
 
 from unidecode import unidecode
 
-from src.py.functions.df_operations import clean_url
+from scripts.segment_macro_map import canonical_segment
+from src.py.functions.df_operations import clean_url, validate_url
 from src.py.functions.file_operations import read_and_filter_csv, read_csv, save_sorted_csv
 from src.py.functions.md_operations import generate_markdown_table, load_header
+from src.py.functions.platform_names import canonical_platform
 from src.py.functions.website_verification import verify_websites_concurrent
 
 # Caminhos dos arquivos
@@ -32,8 +34,11 @@ def setup_logging():
     """Configura o logging com formato padronizado para console."""
     root_logger = logging.getLogger()
     root_logger.setLevel(logging.DEBUG)
+    if any(getattr(handler, "_career_list", False) for handler in root_logger.handlers):
+        return
 
     console_handler = logging.StreamHandler(sys.stdout)
+    console_handler._career_list = True
     console_handler.setLevel(logging.INFO)
     formatter = logging.Formatter(
         "%(asctime)s | %(levelname)-7s | %(message)s",
@@ -59,7 +64,7 @@ def process_new_items(new_items_file, list_file_path):
 
     logger.info("Encontrados %d novos itens em %s", len(new_items), new_items_file)
     for item in new_items:
-        logger.info("  -> %s | %s", item.get("Nome da Empresa", "?"), item.get("URL", "?"))
+        logger.info("  -> %s", item.get("Nome da Empresa") or "?")
 
     existing_items = read_csv(list_file_path)
     existing_urls = set(clean_url(item["URL"]) for item in existing_items)
@@ -68,13 +73,18 @@ def process_new_items(new_items_file, list_file_path):
     duplicates = []
 
     for item in new_items:
-        url = item.get("URL")
-        name = item.get("Nome da Empresa")
-        
-        if not url or not name:
-            logger.warning("Pulando item inválido: %s", item)
+        name = (item.get("Nome da Empresa") or "").strip()
+        url = (item.get("URL") or "").strip()
+        segment = canonical_segment(item.get("Segmento da Empresa") or "", name)
+        platform = canonical_platform(item.get("Plataforma") or "")
+
+        if not url or not name or not segment or not platform:
+            logger.warning("Pulando item inválido: %s", name or "?")
             continue
-            
+        if not validate_url(url):
+            logger.warning("URL rejeitada: %s", name)
+            continue
+
         cleaned_url = clean_url(url)
         if cleaned_url in existing_urls:
             duplicates.append(item)
@@ -84,15 +94,15 @@ def process_new_items(new_items_file, list_file_path):
         new_row = {
             "Status da URL": "0",
             "Data de Entrada": date.today().strftime("%Y-%m-%d"),
-            "Nome da Empresa": item["Nome da Empresa"],
-            "Segmento da Empresa": item["Segmento da Empresa"],
-            "Plataforma": item["Plataforma"],
+            "Nome da Empresa": name,
+            "Segmento da Empresa": segment,
+            "Plataforma": platform,
             "URL": cleaned_url,
         }
         existing_items.append(new_row)
         existing_urls.add(cleaned_url)
         added_count += 1
-        logger.info("Adicionado: %s | %s", item["Nome da Empresa"], cleaned_url)
+        logger.info("Adicionado: %s | %s", name, cleaned_url)
 
     if added_count > 0:
         save_sorted_csv(list_file_path, existing_items, FIELDNAMES)
@@ -164,6 +174,8 @@ def save_results(values, list_file_path, header_file_path, readme_file_path):
         clean_item.pop("Data do Status", None)
         clean_item.pop("Data de Publicação", None)
         clean_item.pop("_error", None)
+        if clean_item.get("Plataforma"):
+            clean_item["Plataforma"] = canonical_platform(clean_item["Plataforma"])
         to_save.append(clean_item)
 
     save_sorted_csv(list_file_path, to_save, fieldnames=FIELDNAMES)

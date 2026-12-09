@@ -61,3 +61,41 @@ class TestValidateUrl:
 
     def test_valid_with_spaces(self):
         assert validate_url("  https://example.com  ") is True
+
+    def test_rejects_userinfo(self):
+        assert validate_url("https://user:pass@example.com") is False
+
+    def test_rejects_loopback(self):
+        assert validate_url("http://127.0.0.1") is False
+        assert validate_url("http://localhost/admin") is False
+        assert validate_url("https://[::1]/") is False
+
+    def test_rejects_metadata_and_private(self):
+        assert validate_url("http://169.254.169.254/latest/meta-data") is False
+        assert validate_url("http://10.1.1.1") is False
+        assert validate_url("http://192.168.0.5") is False
+        assert validate_url("http://100.64.0.1") is False
+
+    def test_accepts_public_ip(self):
+        assert validate_url("https://8.8.8.8") is True
+
+    def test_rejects_internal_space(self):
+        assert validate_url("https://example.com/a b") is False
+
+    def test_rejects_local_suffix(self):
+        assert validate_url("http://printer.local") is False
+        assert validate_url("http://metadata.google.internal") is False
+
+    def test_rejects_obfuscated_ip(self):
+        assert validate_url("http://127.1/") is False
+        assert validate_url("http://0x7f000001/") is False
+        assert validate_url("http://0177.0.0.1/") is False
+        assert validate_url("http://10.0.0.01/") is False
+        assert validate_url("http://%31%32%37%2e%30%2e%30%2e%31/") is False
+        assert validate_url("http://0xA9.0xFE.0xA9.0xFE/") is False
+
+    def test_rejects_multicast_and_mapped_private(self):
+        assert validate_url("http://224.0.0.1/") is False
+        assert validate_url("http://[ff02::1]/") is False
+        assert validate_url("http://[::ffff:100.64.0.1]/") is False
+        assert validate_url("http://[::ffff:8.8.8.8]/") is True
