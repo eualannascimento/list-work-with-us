@@ -1,37 +1,63 @@
-name: 'Expand Large Companies List'
-run-name: 'Discover and add large Brazilian companies to list.csv (manual)'
+name: Expand Large Companies List
+run-name: Discover and add large Brazilian companies to list.csv (manual)
 
 on:
   workflow_dispatch:
     inputs:
       workers:
-        description: 'Parallel workers for URL discovery'
+        description: Parallel workers for URL discovery
         required: false
-        default: '20'
+        default: "20"
 
 permissions:
-  contents: write
+  contents: read
+
+concurrency:
+  group: expand-large-companies
+  cancel-in-progress: false
 
 jobs:
-  expand:
+  test:
     runs-on: ubuntu-latest
-    strategy:
-      matrix:
-        python-version: ["3.10"]
-
+    timeout-minutes: 15
     steps:
-      - name: Github Checkout
-        uses: actions/checkout@v3
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - name: Set up Python ${{ matrix.python-version }}
-        uses: actions/setup-python@v4
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
-          python-version: ${{ matrix.python-version }}
+          python-version: "3.10"
+          cache: pip
 
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+          pip install -r requirements.txt
+
+      - name: Run tests
+        run: pytest -v --tb=short
+
+  expand:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.10"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
 
       - name: Run expansion script
         env:
@@ -42,6 +68,6 @@ jobs:
         run: python main.py
 
       - name: Commit and push changes
-        uses: stefanzweifel/git-auto-commit-action@v4
+        uses: stefanzweifel/git-auto-commit-action@ba8f12b1ba51822476f48735ae8e6308bd9f8be6 # v7.3.1
         with:
-          commit_message: 'chore: expand large-company list via workflow_dispatch'
+          commit_message: "chore: expand large-company list via workflow_dispatch"
