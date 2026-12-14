@@ -34,7 +34,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-08-23,Adonai Supermercados,Varejo e Consumo,Site da Empresa,https://www.adonaisupermercados.com.br/trabalhe-conosco
 1,2026-02-19,ADP,Serviços e Outros,GenericSitemap,https://jobs.adp.com
 1,2026-07-18,Adyen,Financeiro,Greenhouse,https://boards.greenhouse.io/adyen
-1,2026-07-18,AeC,Serviços e Outros,PandaPe,https://aeccentrodecontatos.pandape.com.br
+0,2026-07-18,AeC,Serviços e Outros,PandaPe,https://aeccentrodecontatos.pandape.com.br
 1,2026-08-23,AECOM,Construção e Imóveis,Plataforma Interna,https://aecom.com/careers
 1,2026-02-20,Aegea,Serviços e Outros,Gupy,https://aegea.gupy.io
 1,2026-07-18,Aegro,Agro e Alimentos,Gupy,https://aegro.gupy.io
@@ -132,7 +132,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-05-21,Auxiliadora Predial,Serviços e Outros,Gupy,https://auxiliadorapredial.gupy.io
 1,2025-01-20,Avanade,Tecnologia,Plataforma Interna,https://www.avanade.com/pt-br/career/search-jobs
 1,2026-07-18,Avenue,Financeiro,InHire,https://avenue.inhire.app/vagas
-0,2026-08-23,AXA,Financeiro,Plataforma Interna,https://careers.axa.com/axa-entities/axa-brazil
+1,2026-08-23,AXA,Financeiro,Plataforma Interna,https://careers.axa.com/axa-entities/axa-brazil
 1,2026-08-23,Azevedo & Travassos,Construção e Imóveis,Vagas,https://trabalheconosco.vagas.com.br/azevedo-travassos
 1,2026-02-19,Azos,Financeiro,InHire,https://azos.inhire.app/vagas
 1,2026-02-19,Azul,Serviços e Outros,Gupy,https://voeazul.gupy.io
@@ -141,7 +141,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-02-19,Bacio di Latte,Serviços e Outros,PandaPé,https://baciodilatte.pandape.infojobs.com.br
 1,2026-07-18,Bain & Company,Serviços e Outros,Site da Empresa,https://www.bain.com/careers
 1,2026-07-18,BairesDev,Tecnologia,Site da Empresa,https://www.bairesdev.com/careers
-0,2026-07-18,Baker Tilly,Serviços e Outros,Site da Empresa,https://www.bakertilly.com.br/carreiras
+1,2026-07-18,Baker Tilly,Serviços e Outros,Site da Empresa,https://www.bakertilly.com.br/carreiras
 1,2025-01-23,Ball,Indústria,SuccessFactors,https://jobs.ball.com/search/?q=
 1,2023-02-26,Banco ABC,Financeiro,Gupy,https://abcbrasil.gupy.io
 1,2026-05-20,Banco AMAZONIA,Financeiro,Gupy,https://banco.gupy.io
@@ -185,7 +185,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-02-19,Beleaf,Serviços e Outros,Site da Empresa,https://beleaf.com.br
 1,2026-08-23,Belgo Arames,Indústria,Gupy,https://belgo.gupy.io
 1,2026-02-19,Belvo,Financeiro,Ashby,https://jobs.ashbyhq.com/belvo
-1,2026-02-19,Bemobi,Tecnologia,Gupy,https://bemobi.gupy.io
+0,2026-02-19,Bemobi,Tecnologia,Gupy,https://bemobi.gupy.io
 1,2026-08-23,Bemol,Varejo e Consumo,Gupy,https://bemol.gupy.io
 0,2026-07-18,Bexs,Financeiro,Gupy,https://bexs.gupy.io
 1,2025-03-18,Beyond 101,Tecnologia,Site da Empresa,https://www.beyond101.com
@@ -1012,7 +1012,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-02-19,Omie,Tecnologia,Gupy,https://carreirasomie.gupy.io
 1,2026-08-23,Omint,Saúde,Gupy,https://omint.gupy.io
 1,2026-05-20,Omni,Financeiro,Gupy,https://vemseromni.gupy.io
-0,2025-03-18,ONR – Registro de Imóveis Eletrônico,Serviços e Outros,Quickin,https://jobs.quickin.io/registradores/jobs
+1,2025-03-18,ONR – Registro de Imóveis Eletrônico,Serviços e Outros,Quickin,https://jobs.quickin.io/registradores/jobs
 0,2026-07-18,Open English,Educação,Site da Empresa,https://www.openenglish.com/careers
 1,2026-08-23,OpenText,Tecnologia,GenericSitemap,https://careers.opentext.com
 1,2026-05-21,Opportunity,Financeiro,Gupy,https://opportunity.gupy.io
@@ -1036,7 +1036,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-08-23,Panco,Agro e Alimentos,PandaPé,https://panco.pandape.infojobs.com.br
 1,2026-02-19,Panvel (Dimed),Serviços e Outros,Gupy,https://panvel.gupy.io
 1,2026-02-19,Paramount,Serviços e Outros,SuccessFactors,https://careers.paramount.com
-0,2025-01-23,Paraná Banco,Financeiro,Quickin,https://jobs.quickin.io/paranabanco/jobs
+1,2025-01-23,Paraná Banco,Financeiro,Quickin,https://jobs.quickin.io/paranabanco/jobs
 1,2023-02-26,Paschoalotto,Serviços e Outros,Gupy,https://paschoalotto.gupy.io
 1,2026-08-23,Passarelli,Construção e Imóveis,Gupy,https://carreiraspassarelli.gupy.io
 1,2026-08-23,Patrimar,Construção e Imóveis,Site da Empresa,https://www.patrimar.com.br/fale-conosco/trabalhe-conosco
@@ -1203,7 +1203,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 0,2026-07-18,Sidia,Tecnologia,Gupy,https://sidia.gupy.io
 1,2026-06-06,Siemens Brasil,Indústria,Site da Empresa,https://jobs.siemens.com
 0,2026-07-18,Siemens Gamesa,Energia e Utilities,Site da Empresa,https://www.siemensgamesa.com/careers
-0,2026-07-18,Sigma Lithium,Indústria,Site da Empresa,https://www.sigmalithiumresources.com/careers
+1,2026-07-18,Sigma Lithium,Indústria,Site da Empresa,https://www.sigmalithiumresources.com/careers
 1,2026-07-18,Sigmoid,Tecnologia,Greenhouse,https://boards.greenhouse.io/sigmoid
 1,2026-08-23,Simon-Kucher,Serviços e Outros,Site da Empresa,https://www.simon-kucher.com/en/careers
 1,2026-02-19,Simpar,Serviços e Outros,Gupy,https://simpar.gupy.io
@@ -1241,7 +1241,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-02-19,Spotify,Serviços e Outros,Lever,https://jobs.lever.co/spotify
 1,2025-03-18,Spread,Tecnologia,Gupy,https://spread.gupy.io
 1,2026-08-23,SPX Capital,Financeiro,Gupy,https://spx.gupy.io
-0,2026-08-23,St Marche,Varejo e Consumo,PandaPé,https://stmarche.pandape.infojobs.com.br
+1,2026-08-23,St Marche,Varejo e Consumo,PandaPé,https://stmarche.pandape.infojobs.com.br
 1,2026-08-23,Standard Chartered,Financeiro,Site da Empresa,https://www.sc.com/en/global-careers
 0,2026-07-18,Stara,Indústria,Gupy,https://stara.gupy.io
 1,2026-07-18,Starburst,Tecnologia,Greenhouse,https://boards.greenhouse.io/starburst
@@ -1464,7 +1464,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 0,2026-07-18,Zippi,Financeiro,Gupy,https://zippi.gupy.io
 1,2026-07-18,Zoetis,Saúde,Workday,https://zoetis.wd5.myworkdayjobs.com/zoetis
 1,2026-07-18,Zoho,Tecnologia,Site da Empresa,https://www.zoho.com/careers
-0,2026-02-19,Zoom,Tecnologia,GenericSitemap,https://careers.zoom.us
+1,2026-02-19,Zoom,Tecnologia,GenericSitemap,https://careers.zoom.us
 0,2026-07-18,Zoop,Financeiro,Gupy,https://zoop.gupy.io
 0,2026-07-18,Zro Bank,Financeiro,Gupy,https://zrobank.gupy.io
 1,2026-08-23,ZS,Serviços e Outros,Site da Empresa,https://www.zs.com/careers/where-we-work/latin-america/brazil
