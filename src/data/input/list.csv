@@ -214,8 +214,8 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-08-23,Bold,Saúde,Greenhouse,https://boards.greenhouse.io/bold
 1,2025-03-22,BoldMetrics,Serviços e Outros,Greenhouse,https://job-boards.greenhouse.io/boldmetrics
 1,2026-08-23,Bom Futuro,Agro e Alimentos,Vagas,https://trabalheconosco.vagas.com.br/bom-futuro
-1,2025-01-23,Booking,Serviços e Outros,iCIMS,https://external-workingatbooking.icims.com
-1,2026-02-19,Booking.com,Serviços e Outros,Site da Empresa,https://jobs.booking.com
+0,2025-01-23,Booking,Serviços e Outros,iCIMS,https://external-workingatbooking.icims.com
+0,2026-02-19,Booking.com,Serviços e Outros,Site da Empresa,https://jobs.booking.com
 1,2025-01-19,Bosch Group,Indústria,SmartRecruiters,https://careers.smartrecruiters.com/BoschGroup
 1,2026-07-18,Boston Consulting Group,Serviços e Outros,Eightfold,https://bcg.eightfold.ai/careers/join
 1,2025-04-26,Boulder Colorado,Serviços e Outros,Workday,https://bouldercolorado.wd1.myworkdayjobs.com/en-US/External
@@ -606,7 +606,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 0,2026-02-20,Grupo Bertolini,Indústria,Gupy,https://bertolini.gupy.io
 0,2026-07-18,Grupo Bimbo,Agro e Alimentos,Site da Empresa,https://grupobimbo.com/careers
 1,2026-02-19,Grupo Boticário,Serviços e Outros,Gupy,https://grupoboticario.gupy.io
-1,2026-08-23,Grupo Cacique,Agro e Alimentos,Site da Empresa,https://cacique.com.br/trabalhe-conosco
+0,2026-08-23,Grupo Cacique,Agro e Alimentos,Site da Empresa,https://cacique.com.br/trabalhe-conosco
 1,2023-02-26,Grupo Carrefour,Serviços e Outros,PandaPé,https://corporativo-grupocarrefourbrasil.pandape.infojobs.com.br
 1,2023-02-26,Grupo Casas Bahia,Serviços e Outros,Gupy,https://corporativogrupocasasbahia.gupy.io
 1,2026-08-23,Grupo CRM,Varejo e Consumo,Gupy,https://grupocrm.gupy.io
@@ -688,11 +688,11 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-02-20,Hospital Moinhos de Vento,Saúde,Gupy,https://hospitalmoinhos.gupy.io
 1,2026-05-21,Hospital Oswaldo Cruz,Saúde,Gupy,https://hospitaloswaldocruz.gupy.io
 1,2026-08-23,Hospital Pequeno Príncipe,Saúde,PandaPe,https://hospitalpequenoprincipe.pandape.infojobs.com.br
-1,2026-08-23,Hospital Santa Catarina Paulista,Saúde,PandaPé,https://redesantacatarinahospitalsantacatarinapaulista.pandape.infojobs.com.br
+0,2026-08-23,Hospital Santa Catarina Paulista,Saúde,PandaPé,https://redesantacatarinahospitalsantacatarinapaulista.pandape.infojobs.com.br
 1,2026-08-23,Hospital São Camilo,Saúde,Site da Empresa,https://www.hospitalsaocamilo.org.br/trabalhe-conosco
 1,2026-05-21,Hospital São Lucas,Saúde,Gupy,https://hospitalsaolucas.gupy.io
 1,2025-01-19,Hospital Sírio-Libanês,Saúde,SuccessFactors RCM,https://career19.sapsf.com/careers?company=sociedad02
-1,2023-02-26,Hotmart,Tecnologia,Greenhouse,https://boards.eu.greenhouse.io/hotmartcareersbr
+0,2023-02-26,Hotmart,Tecnologia,Greenhouse,https://boards.eu.greenhouse.io/hotmartcareersbr
 1,2026-07-18,HP Inc.,Tecnologia,Site da Empresa,https://jobs.hp.com
 1,2026-05-21,HPE,Tecnologia,Gupy,https://hpe.gupy.io
 1,2026-08-23,HSBC,Financeiro,Site da Empresa,https://www.hsbc.com/careers
@@ -701,7 +701,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 0,2026-07-18,Huggy,Tecnologia,Gupy,https://huggy.gupy.io
 0,2026-07-18,Hurb,Serviços e Outros,Gupy,https://hurb.gupy.io
 1,2026-02-19,Hyatt,Serviços e Outros,Site da Empresa,https://careers.hyatt.com
-1,2025-03-18,Hyland,Tecnologia,iCIMS,https://careers-hyland.icims.com
+0,2025-03-18,Hyland,Tecnologia,iCIMS,https://careers-hyland.icims.com
 1,2026-02-19,Hypera Pharma,Saúde,Gupy,https://hyperapharma.gupy.io
 0,2026-07-18,Hyundai,Indústria,Gupy,https://hyundai.gupy.io
 1,2026-08-23,Hyva do Brasil,Indústria,Gupy,https://hyvadobrasil.gupy.io
@@ -1017,7 +1017,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-08-23,OpenText,Tecnologia,GenericSitemap,https://careers.opentext.com
 1,2026-05-21,Opportunity,Financeiro,Gupy,https://opportunity.gupy.io
 1,2026-02-19,Oracle,Tecnologia,Site da Empresa,https://www.oracle.com/careers
-1,2026-08-23,Orange Business,Tecnologia,GenericSitemap,https://careers-orange.icims.com
+0,2026-08-23,Orange Business,Tecnologia,GenericSitemap,https://careers-orange.icims.com
 1,2026-07-18,Organon,Saúde,Site da Empresa,https://www.organon.com/careers
 1,2026-02-19,Orizon,Serviços e Outros,Gupy,https://orizon.gupy.io
 1,2026-08-23,Otis Brasil,Indústria,Workday,https://otis.wd504.myworkdayjobs.com/REC_Ext_Gateway
@@ -1079,7 +1079,7 @@ Status da URL,Data de Entrada,Nome da Empresa,Segmento da Empresa,Plataforma,URL
 1,2026-05-21,Privalia,Tecnologia,Gupy,https://privalia.gupy.io
 0,2026-07-18,Profarma,Saúde,Gupy,https://profarma.gupy.io
 1,2026-08-23,Proofpoint,Tecnologia,Workday,https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers
-1,2026-05-21,Protiviti,Serviços e Outros,Gupy,https://protiviti.gupy.io
+0,2026-05-21,Protiviti,Serviços e Outros,Gupy,https://protiviti.gupy.io
 1,2025-01-20,Proton,Tecnologia,Greenhouse,https://job-boards.eu.greenhouse.io/proton
 0,2026-07-18,Provi,Financeiro,Gupy,https://provi.gupy.io
 1,2026-08-23,Prudential do Brasil,Financeiro,Plataforma Interna,https://www.prudential.com.br/carreiras
